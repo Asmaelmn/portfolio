@@ -1,17 +1,14 @@
+import { useTranslation } from 'react-i18next';
 import './Hero.css';
 
-type HeroProps = {
-  name: string;
-  title: string;
-  tagline: string;
-};
+function Hero() {
+  const { t } = useTranslation();
 
-function Hero({ name, title, tagline }: HeroProps) {
   return (
     <section className="hero">
-      <h1>{name}</h1>
-      <h2>{title}</h2>
-      <p>{tagline}</p>
+      <h1>{t('hero.name')}</h1>
+      <h2>{t('hero.title')}</h2>
+      <p>{t('hero.tagline')}</p>
     </section>
   );
 }

@@ -1,0 +1,81 @@
+{
+  "hero": {
+    "name": "Asma El Mouhsine",
+    "title": "Engineering Student — Centrale de Lyon | Data Science, KTH",
+    "tagline": "Passionate about machine learning, NLP and statistical modeling — seeking a final-year internship starting August 2026."
+  },
+  "about": {
+    "sectionTitle": "Education",
+    "education": {
+      "centrale": {
+        "program": "General Engineering Program",
+        "details": "Machine Learning, Data Analysis and Pattern Recognition, Algorithms and Reasoning, GUI Programming in C++"
+      },
+      "kth": {
+        "program": "Double Degree — M.Sc. Applied and Computational Mathematics (Data Science track)",
+        "details": "Statistical Learning, Time Series Analysis, Deep Learning in Data Science, Regression Analysis"
+      },
+      "lycee": {
+        "program": "Intensive training in mathematics and physics (CPGE), MPSI–MP*"
+      }
+    }
+  },
+  "experience": {
+    "sectionTitle": "Experience",
+    "role": "Junior Data Analyst",
+    "bullets": {
+      "dataPipelines": "Cleaned and automated large-scale alumni survey data pipelines using Python and Streamlit",
+      "nlpPreprocessing": "Designed NLP preprocessing pipelines using regex, fuzzy matching, and transformer-based embeddings",
+      "insertml": "Contributed to InsertML, a data science project with Mazars, to predict alumni career outcomes",
+      "eda": "Conducted extensive EDA and feature engineering to support modeling and strategic insights",
+      "delivery": "Delivered production-ready code using Git, CI/CD, pytest and code quality tools"
+    }
+  },
+  "projects": {
+    "sectionTitle": "Projects",
+    "items": {
+      "fracture": {
+        "title": "Bone Fracture Detection — Computer Vision",
+        "bullets": {
+          "modeling": "Developed CNN and SVM models for automated fracture diagnosis",
+          "preprocessing": "Designed preprocessing pipeline (inpainting, cropping, normalization)",
+          "augmentation": "Improved robustness through data augmentation"
+        }
+      },
+      "rag": {
+        "title": "RAG PDF Chatbot (Student Assistant)",
+        "bullets": {
+          "rag": "Built a Retrieval-Augmented Generation system to answer questions from user-uploaded PDFs",
+          "faiss": "Implemented document parsing, chunking, and semantic search using FAISS",
+          "llm": "Integrated an LLM to generate context-aware answers with source citations",
+          "streamlit": "Developed an interactive web interface using Streamlit"
+        }
+      },
+      "survival": {
+        "title": "Survival Analysis for Acute Myeloid Leukemia",
+        "bullets": {
+          "challenge": "Challenge Data ENS by QRT",
+          "modeling": "Applied statistical modeling for risk prediction and decision support",
+          "features": "Feature engineering on clinical and genomic variables"
+        }
+      },
+      "transformers": {
+        "title": "Transformer Architectures and NLP Research",
+        "bullets": {
+          "sentiment": "Built a sentiment analysis model using CamemBERT — 95.91% accuracy on French movie reviews",
+          "complexity": "Analyzed computational complexity differences between Transformers and Mamba architectures"
+        }
+      },
+      "har": {
+        "title": "Human Activity Recognition (Wearable Sensors)",
+        "bullets": {
+          "preprocessing": "Designed signal preprocessing and time-domain feature engineering",
+          "models": "Trained and compared Logistic Regression, Random Forest, and XGBoost models"
+        }
+      }
+    }
+  },
+  "contact": {
+    "sectionTitle": "Contact"
+  }
+}

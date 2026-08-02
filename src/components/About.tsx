@@ -1,36 +1,39 @@
+import { useTranslation } from 'react-i18next';
 import './About.css';
 
 type Education = {
   school: string;
-  program: string;
+  programKey: string;
   period: string;
-  details?: string;
+  detailsKey?: string;
 };
 
 const educationList: Education[] = [
   {
     school: 'Centrale de Lyon',
-    program: 'General Engineering Program',
+    programKey: 'about.education.centrale.program',
     period: 'Sept. 2023 – Present',
-    details: 'Machine Learning, Data Analysis and Pattern Recognition, Algorithms and Reasoning, GUI Programming in C++',
+    detailsKey: 'about.education.centrale.details',
   },
   {
     school: 'KTH Royal Institute of Technology',
-    program: 'Double Degree — M.Sc. Applied and Computational Mathematics (Data Science track)',
+    programKey: 'about.education.kth.program',
     period: 'Sept. 2025 – Present',
-    details: 'Statistical Learning, Time Series Analysis, Deep Learning in Data Science, Regression Analysis',
+    detailsKey: 'about.education.kth.details',
   },
   {
     school: 'Lycée Mohammed VI of Excellence',
-    program: 'Intensive training in mathematics and physics (CPGE), MPSI–MP*',
+    programKey: 'about.education.lycee.program',
     period: 'Sept. 2021 – July 2023',
   },
 ];
 
 function About() {
+  const { t } = useTranslation();
+
   return (
     <section id="about">
-      <h2 className="section-title">Education</h2>
+      <h2 className="section-title">{t('about.sectionTitle')}</h2>
       <div className="education-list">
         {educationList.map((edu) => (
           <div className="education-item" key={edu.school}>
@@ -38,8 +41,8 @@ function About() {
               <h3>{edu.school}</h3>
               <span className="period">{edu.period}</span>
             </div>
-            <p className="program">{edu.program}</p>
-            {edu.details && <p className="details">{edu.details}</p>}
+            <p className="program">{t(edu.programKey)}</p>
+            {edu.detailsKey && <p className="details">{t(edu.detailsKey)}</p>}
           </div>
         ))}
       </div>

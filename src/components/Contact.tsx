@@ -1,9 +1,12 @@
+import { useTranslation } from 'react-i18next';
 import './Contact.css';
 
 function Contact() {
+  const { t } = useTranslation();
+
   return (
     <section id="contact">
-      <h2 className="section-title">Contact</h2>
+      <h2 className="section-title">{t('contact.sectionTitle')}</h2>
       <div className="contact-links">
         <a href="mailto:asma.elmouhsine@outlook.com">asma.elmouhsine@outlook.com</a>
         <a href="tel:+33745655847">+33 7 45 65 58 47</a>

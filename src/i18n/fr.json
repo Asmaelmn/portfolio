@@ -1,0 +1,81 @@
+{
+  "hero": {
+    "name": "Asma El Mouhsine",
+    "title": "Étudiante ingénieure — Centrale de Lyon | Data Science, KTH",
+    "tagline": "Passionnée par le machine learning, le NLP et la modélisation statistique — à la recherche d’un stage de fin d’études à partir d’août 2026."
+  },
+  "about": {
+    "sectionTitle": "Formation",
+    "education": {
+      "centrale": {
+        "program": "Programme ingénieur généraliste",
+        "details": "Machine learning, analyse de données et reconnaissance de formes, algorithmes et raisonnement, programmation d'interfaces graphiques en C++"
+      },
+      "kth": {
+        "program": "Double diplôme — M.Sc. Applied and Computational Mathematics (parcours Data Science)",
+        "details": "Apprentissage statistique, analyse de séries temporelles, deep learning en data science, régression"
+      },
+      "lycee": {
+        "program": "Formation intensive en mathématiques et physique (CPGE), MPSI–MP*"
+      }
+    }
+  },
+  "experience": {
+    "sectionTitle": "Expérience",
+    "role": "Junior Data Analyst",
+    "bullets": {
+      "dataPipelines": "Nettoyé et automatisé des pipelines de données d’enquêtes alumni à grande échelle avec Python et Streamlit",
+      "nlpPreprocessing": "Conçu des pipelines de prétraitement NLP avec regex, fuzzy matching et des embeddings basés sur des transformers",
+      "insertml": "Contribué à InsertML, un projet data science avec Mazars, pour prédire les trajectoires professionnelles des alumni",
+      "eda": "Mené une analyse exploratoire approfondie et du feature engineering pour soutenir la modélisation et les insights stratégiques",
+      "delivery": "Livré du code prêt pour la production avec Git, CI/CD, pytest et des outils de qualité de code"
+    }
+  },
+  "projects": {
+    "sectionTitle": "Projets",
+    "items": {
+      "fracture": {
+        "title": "Détection de fractures osseuses — Computer Vision",
+        "bullets": {
+          "modeling": "Développé des modèles CNN et SVM pour le diagnostic automatisé des fractures",
+          "preprocessing": "Conçu un pipeline de prétraitement (inpainting, recadrage, normalisation)",
+          "augmentation": "Amélioré la robustesse grâce à l’augmentation de données"
+        }
+      },
+      "rag": {
+        "title": "Chatbot RAG sur PDF (Assistant étudiant)",
+        "bullets": {
+          "rag": "Développé un système de Retrieval-Augmented Generation pour répondre aux questions à partir de PDF importés par l’utilisateur",
+          "faiss": "Implémenté l’analyse documentaire, le découpage en segments et la recherche sémantique avec FAISS",
+          "llm": "Intégré un LLM pour générer des réponses contextualisées avec citations des sources",
+          "streamlit": "Créé une interface web interactive avec Streamlit"
+        }
+      },
+      "survival": {
+        "title": "Analyse de survie pour la leucémie myéloïde aiguë",
+        "bullets": {
+          "challenge": "Challenge Data ENS by QRT",
+          "modeling": "Appliqué de la modélisation statistique pour la prédiction du risque et l’aide à la décision",
+          "features": "Feature engineering sur des variables cliniques et génomiques"
+        }
+      },
+      "transformers": {
+        "title": "Architectures Transformer et recherche NLP",
+        "bullets": {
+          "sentiment": "Construit un modèle d’analyse de sentiment avec CamemBERT — 95,91 % de précision sur des avis de films en français",
+          "complexity": "Analysé les différences de complexité computationnelle entre les architectures Transformer et Mamba"
+        }
+      },
+      "har": {
+        "title": "Reconnaissance d’activités humaines (capteurs portables)",
+        "bullets": {
+          "preprocessing": "Conçu le prétraitement des signaux et le feature engineering dans le domaine temporel",
+          "models": "Entraîné et comparé des modèles de régression logistique, Random Forest et XGBoost"
+        }
+      }
+    }
+  },
+  "contact": {
+    "sectionTitle": "Contact"
+  }
+}

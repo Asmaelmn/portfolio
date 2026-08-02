@@ -1,64 +1,66 @@
+import { useTranslation } from 'react-i18next';
 import './Projects.css';
 
 type Project = {
-  title: string;
-  description: string[];
-  tech?: string[];
+  titleKey: string;
+  descriptionKeys: string[];
 };
 
 const projects: Project[] = [
   {
-    title: 'Bone Fracture Detection — Computer Vision',
-    description: [
-      'Developed CNN and SVM models for automated fracture diagnosis',
-      'Designed preprocessing pipeline (inpainting, cropping, normalization)',
-      'Improved robustness through data augmentation',
+    titleKey: 'projects.items.fracture.title',
+    descriptionKeys: [
+      'projects.items.fracture.bullets.modeling',
+      'projects.items.fracture.bullets.preprocessing',
+      'projects.items.fracture.bullets.augmentation',
     ],
   },
   {
-    title: 'RAG PDF Chatbot (Student Assistant)',
-    description: [
-      'Built a Retrieval-Augmented Generation system to answer questions from user-uploaded PDFs',
-      'Implemented document parsing, chunking, and semantic search using FAISS',
-      'Integrated an LLM to generate context-aware answers with source citations',
-      'Developed an interactive web interface using Streamlit',
+    titleKey: 'projects.items.rag.title',
+    descriptionKeys: [
+      'projects.items.rag.bullets.rag',
+      'projects.items.rag.bullets.faiss',
+      'projects.items.rag.bullets.llm',
+      'projects.items.rag.bullets.streamlit',
     ],
   },
   {
-    title: 'Survival Analysis for Acute Myeloid Leukemia',
-    description: [
-      'Challenge Data ENS by QRT',
-      'Applied statistical modeling for risk prediction and decision support',
-      'Feature engineering on clinical and genomic variables',
+    titleKey: 'projects.items.survival.title',
+    descriptionKeys: [
+      'projects.items.survival.bullets.challenge',
+      'projects.items.survival.bullets.modeling',
+      'projects.items.survival.bullets.features',
     ],
   },
   {
-    title: 'Transformer Architectures and NLP Research',
-    description: [
-      'Built a sentiment analysis model using CamemBERT — 95.91% accuracy on French movie reviews',
-      'Analyzed computational complexity differences between Transformers and Mamba architectures',
+    titleKey: 'projects.items.transformers.title',
+    descriptionKeys: [
+      'projects.items.transformers.bullets.sentiment',
+      'projects.items.transformers.bullets.complexity',
     ],
   },
   {
-    title: 'Human Activity Recognition (Wearable Sensors)',
-    description: [
-      'Designed signal preprocessing and time-domain feature engineering',
-      'Trained and compared Logistic Regression, Random Forest, and XGBoost models',
+    titleKey: 'projects.items.har.title',
+    descriptionKeys: [
+      'projects.items.har.bullets.preprocessing',
+      'projects.items.har.bullets.models',
     ],
   },
 ];
 
 function Projects() {
+  const { t } = useTranslation();
+
   return (
     <section id="projects">
-      <h2 className="section-title">Projects</h2>
+      <h2 className="section-title">{t('projects.sectionTitle')}</h2>
       <div className="projects-grid">
         {projects.map((project) => (
-          <div className="project-card" key={project.title}>
-            <h3>{project.title}</h3>
+          <div className="project-card" key={project.titleKey}>
+            <h3>{t(project.titleKey)}</h3>
             <ul>
-              {project.description.map((line) => (
-                <li key={line}>{line}</li>
+              {project.descriptionKeys.map((lineKey) => (
+                <li key={lineKey}>{t(lineKey)}</li>
               ))}
             </ul>
           </div>
