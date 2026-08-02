@@ -1,14 +1,22 @@
 import './App.css'
 import Hero from './components/Hero'
+import About from './components/About'
+import Experience from './components/Experience'
+import Projects from './components/Projects'
+import Contact from './components/Contact'
 
 function App() {
   return (
     <div className="app">
       <Hero
         name="Asma El Mouhsine"
-        title="Élève ingénieure généraliste — Centrale de Lyon | Double diplôme Data Science, KTH Royal Institute of Technology"
-        tagline="Passionnée par le machine learning, le NLP et la modélisation statistique — à la recherche d'un stage de fin d'études à partir de septembre 2026."
+        title="Engineering Student — Centrale de Lyon | Data Science, KTH"
+        tagline="Passionate about machine learning, NLP and statistical modeling — seeking a final-year internship starting August 2026."
       />
+      <About />
+      <Experience />
+      <Projects />
+      <Contact />
     </div>
   )
 }

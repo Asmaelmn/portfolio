@@ -1,19 +1,42 @@
 :root {
-  /* Couleurs — thème clair (par défaut) */
-  --color-bg: #ffffff;
-  --color-text: #1a1a1a;
-  --color-text-muted: #5c5c5c;
-  --color-accent: #2b4c7e;
-  --color-border: #e5e5e5;
+  --color-bg: #fbfcfe;
+  --color-bg-alt: #f2f6fa;
+  --color-text: #1c2430;
+  --color-text-muted: #5b6472;
+  --color-accent: #4f86c6;      /* baby blue — remplace par #5b8c74 pour un vert sauge */
+  --color-accent-soft: #e8f1fa;
+  --color-border: #e3e8ef;
 
-  /* Typographie */
   --font-main: "Inter", "Segoe UI", sans-serif;
 
-  /* Espacements */
   --spacing-sm: 0.5rem;
   --spacing-md: 1rem;
   --spacing-lg: 2rem;
   --spacing-xl: 4rem;
+
+  --max-width: 900px;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  font-family: var(--font-main);
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  line-height: 1.6;
+}
+
+section {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: var(--spacing-xl) var(--spacing-lg);
+}
+
+h2.section-title {
+  font-size: clamp(1.5rem, 3vw, 2.2rem);
+  font-weight: 700;
+  margin-bottom: var(--spacing-lg);
+  color: var(--color-text);
 }
 
 * {

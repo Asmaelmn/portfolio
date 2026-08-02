@@ -1,0 +1,43 @@
+.experience-item {
+  border-left: 2px solid var(--color-accent);
+  padding-left: var(--spacing-md);
+}
+
+.experience-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: var(--spacing-sm);
+  margin-bottom: var(--spacing-md);
+}
+
+.experience-header h3 {
+  font-size: 1.2rem;
+  font-weight: 600;
+}
+
+.company {
+  color: var(--color-text-muted);
+  font-size: 0.95rem;
+}
+
+.experience-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-sm);
+}
+
+.experience-list li {
+  position: relative;
+  padding-left: 1.2rem;
+  color: var(--color-text);
+}
+
+.experience-list li::before {
+  content: '—';
+  position: absolute;
+  left: 0;
+  color: var(--color-accent);
+}
