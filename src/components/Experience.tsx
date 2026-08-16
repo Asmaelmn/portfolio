@@ -1,4 +1,6 @@
 import { useTranslation } from 'react-i18next';
+import { motion } from 'framer-motion';
+import { sectionMotion } from '../motion';
 import './Experience.css';
 
 const bulletKeys = [
@@ -9,27 +11,41 @@ const bulletKeys = [
   'experience.bullets.delivery',
 ];
 
+const stack = ['Python', 'Streamlit', 'NLP', 'EDA', 'CI/CD'];
+
 function Experience() {
   const { t } = useTranslation();
 
   return (
-    <section id="experience">
-      <h2 className="section-title">{t('experience.sectionTitle')}</h2>
-      <div className="experience-item">
-        <div className="experience-header">
-          <div>
-            <h3>{t('experience.role')}</h3>
-            <p className="company">Galileo Global Education — Paris</p>
-          </div>
-          <span className="period">May 2025 – Aug. 2025</span>
-        </div>
-        <ul className="experience-list">
-          {bulletKeys.map((key) => (
-            <li key={key}>{t(key)}</li>
-          ))}
-        </ul>
+    <motion.section className="content-panel experience-panel" id="experience" {...sectionMotion}>
+      <div className="section-heading">
+        <p className="section-label">02</p>
+        <h2 className="section-title">{t('experience.sectionTitle')}</h2>
       </div>
-    </section>
+
+      <div className="experience-masthead">
+        <h3>{t('experience.role')}</h3>
+        <p className="experience-byline">
+          Galileo Global Education — Paris <span className="experience-dot">·</span> May – Aug. 2025
+        </p>
+      </div>
+
+      <div className="experience-body">
+        <ol className="experience-list">
+          {bulletKeys.map((key, index) => (
+            <li key={key}>
+              <span className="experience-list-index">{String(index + 1).padStart(2, '0')}</span>
+              <span>{t(key)}</span>
+            </li>
+          ))}
+        </ol>
+
+        <aside className="experience-stack">
+          <p className="experience-stack-label">{t('experience.stackLabel', 'Stack')}</p>
+          <p className="experience-stack-value">{stack.join(' · ')}</p>
+        </aside>
+      </div>
+    </motion.section>
   );
 }
 

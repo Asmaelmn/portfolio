@@ -1,34 +1,106 @@
-.projects-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-  gap: var(--spacing-lg);
+.projects-intro {
+  max-width: 46rem;
+  margin-top: 0.4rem;
+  margin-bottom: 3.5rem;
+  font-family: var(--font-body);
+  font-size: clamp(1rem, 1.4vw, 1.15rem);
+  line-height: 1.8;
+  color: var(--color-text-muted);
 }
 
-.project-card {
-  background: var(--color-bg-alt);
-  border-radius: 12px;
-  padding: var(--spacing-lg);
-  transition: transform 0.2s ease;
-}
-
-.project-card:hover {
-  transform: translateY(-4px);
-}
-
-.project-card h3 {
-  font-size: 1.1rem;
-  font-weight: 600;
-  margin-bottom: var(--spacing-sm);
-}
-
-.project-card ul {
-  list-style: none;
+.projects-list {
   display: flex;
   flex-direction: column;
-  gap: 6px;
 }
 
-.project-card li {
-  font-size: 0.92rem;
+.project-row {
+  display: grid;
+  grid-template-columns: minmax(140px, 0.35fr) minmax(0, 1fr);
+  gap: 2.5rem;
+  padding: 2.6rem 0;
+  border-top: 1px solid var(--color-border);
+  transition: padding-left 0.35s ease;
+}
+
+.project-row:first-child {
+  border-top: 0;
+  padding-top: 0;
+}
+
+.project-row:hover {
+  padding-left: 0.8rem;
+}
+
+.project-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.project-index {
+  font-family: var(--font-mono);
+  font-size: 0.85rem;
+  color: var(--color-text-faint);
+  transition: color 0.3s ease;
+}
+
+.project-row:hover .project-index {
+  color: var(--color-accent);
+}
+
+.project-category {
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--color-text-faint);
+}
+
+.project-content h3 {
+  font-family: var(--font-display);
+  font-weight: 300;
+  font-style: italic;
+  font-size: clamp(1.5rem, 2.6vw, 2.5rem);
+  line-height: 1.15;
+  color: var(--color-text);
+  transition: color 0.3s ease;
+}
+
+.project-row:hover .project-content h3 {
+  color: var(--color-accent);
+}
+
+.project-content ul {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+  margin-top: 1.2rem;
+  list-style: none;
+}
+
+.project-content li {
+  position: relative;
+  padding-left: 1.1rem;
+  font-family: var(--font-body);
+  font-size: 0.96rem;
+  line-height: 1.7;
   color: var(--color-text-muted);
+}
+
+.project-content li::before {
+  content: '—';
+  position: absolute;
+  left: 0;
+  color: var(--color-text-faint);
+}
+
+@media (max-width: 760px) {
+  .project-row {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+
+  .project-row:hover {
+    padding-left: 0;
+  }
 }

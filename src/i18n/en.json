@@ -1,11 +1,50 @@
 {
   "hero": {
     "name": "Asma El Mouhsine",
-    "title": "Engineering Student — Centrale de Lyon | Data Science, KTH",
-    "tagline": "Passionate about machine learning, NLP and statistical modeling — seeking a final-year internship starting August 2026."
+    "eyebrow": "Centrale Lyon × KTH Royal Institute of Technology",
+    "intro": "Passionate about building intelligent systems through machine learning, optimization and statistics. Currently contributing to AI initiatives at Ardian while pursuing a double degree between Centrale Lyon and KTH.",
+    "tagline": "I work where uncertainty meets rigor — building models that hold up outside the notebook.",
+    "getInTouch": "Get in touch",
+    "downloadResume": "Download my CV",
+
+    "facts": {
+      "focusLabel": "Focus",
+      "focusValue": "Machine Learning · Optimization · Statistics",
+
+      "currentLabel": "Currently",
+      "currentValue": "Data Scientist Intern — Ardian",
+
+      "educationLabel": "Education",
+      "educationValue": "Centrale Lyon × KTH",
+
+      "locationLabel": "Paris, France"
+    }
   },
+
+  "nav": {
+    "home": "HOME",
+    "about": "ABOUT",
+    "experience": "EXPERIENCE",
+    "projects": "PROJECTS",
+    "contact": "CONTACT"
+  },
+
   "about": {
     "sectionTitle": "Education",
+
+    "lede": "Trained to move fluidly between rigorous engineering and applied statistics, I turn complex problems into clear, usable systems.",
+
+    "stats": {
+      "institutionsLabel": "Institutions",
+      "institutionsValue": "03",
+
+      "countriesLabel": "Countries studied in",
+      "countriesValue": "03",
+
+      "doubleDegreeLabel": "Double degree — Engineering + Data Science",
+      "doubleDegreeValue": "01"
+    },
+
     "education": {
       "centrale": {
         "program": "General Engineering Program",
@@ -20,9 +59,14 @@
       }
     }
   },
+
   "experience": {
     "sectionTitle": "Experience",
+
+    "stackLabel": "Stack",
+
     "role": "Junior Data Analyst",
+
     "bullets": {
       "dataPipelines": "Cleaned and automated large-scale alumni survey data pipelines using Python and Streamlit",
       "nlpPreprocessing": "Designed NLP preprocessing pipelines using regex, fuzzy matching, and transformer-based embeddings",
@@ -31,8 +75,12 @@
       "delivery": "Delivered production-ready code using Git, CI/CD, pytest and code quality tools"
     }
   },
+
   "projects": {
     "sectionTitle": "Projects",
+
+    "intro": "A selected set of projects, from first model to shipped interface.",
+
     "items": {
       "fracture": {
         "title": "Bone Fracture Detection — Computer Vision",
@@ -42,6 +90,7 @@
           "augmentation": "Improved robustness through data augmentation"
         }
       },
+
       "rag": {
         "title": "RAG PDF Chatbot (Student Assistant)",
         "bullets": {
@@ -51,6 +100,7 @@
           "streamlit": "Developed an interactive web interface using Streamlit"
         }
       },
+
       "survival": {
         "title": "Survival Analysis for Acute Myeloid Leukemia",
         "bullets": {
@@ -59,6 +109,7 @@
           "features": "Feature engineering on clinical and genomic variables"
         }
       },
+
       "transformers": {
         "title": "Transformer Architectures and NLP Research",
         "bullets": {
@@ -66,6 +117,7 @@
           "complexity": "Analyzed computational complexity differences between Transformers and Mamba architectures"
         }
       },
+
       "har": {
         "title": "Human Activity Recognition (Wearable Sensors)",
         "bullets": {
@@ -75,7 +127,21 @@
       }
     }
   },
+
   "contact": {
-    "sectionTitle": "Contact"
+    "sectionTitle": "Contact",
+
+    "lede": "Let's build something precise together.",
+
+    "sub": "Open to internships, research-oriented projects, and thoughtful collaborations.",
+
+    "location": "Paris, France",
+
+    "links": {
+      "email": "Email",
+      "phone": "Phone",
+      "linkedin": "LinkedIn",
+      "github": "GitHub"
+    }
   }
 }

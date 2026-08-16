@@ -1,3 +1,6 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600&family=Inter:wght@400;500;600;700&display=swap');
+@import 'tailwindcss';
+
 :root {
   --color-bg: #fbfcfe;
   --color-bg-alt: #f2f6fa;
@@ -7,12 +10,19 @@
   --color-accent-soft: #e8f1fa;
   --color-border: #e3e8ef;
 
-  --font-main: "Inter", "Segoe UI", sans-serif;
+  --font-main: "Inter", sans-serif;
+
 
   --spacing-sm: 0.5rem;
   --spacing-md: 1rem;
   --spacing-lg: 2rem;
   --spacing-xl: 4rem;
+  --spacing-section: 6rem;
+
+  --font-display: "Fraunces", serif;
+  --font-mono: "IBM Plex Mono", monospace;
+
+  --color-text-faint: #7d8899;
 
   --max-width: 900px;
 
@@ -27,6 +37,7 @@
   --color-accent: #6fa0d6;
   --color-accent-soft: #1a2a3d;
   --color-border: #2a3645;
+  --color-text-faint: #7f8a9a;
 
   color-scheme: dark;
 }

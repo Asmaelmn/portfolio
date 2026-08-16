@@ -1,81 +1,147 @@
 {
   "hero": {
     "name": "Asma El Mouhsine",
-    "title": "Étudiante ingénieure — Centrale de Lyon | Data Science, KTH",
-    "tagline": "Passionnée par le machine learning, le NLP et la modélisation statistique — à la recherche d’un stage de fin d’études à partir d’août 2026."
+    "eyebrow": "Centrale Lyon × KTH Royal Institute of Technology",
+    "intro": "Passionnée par le développement de systèmes intelligents grâce au machine learning, à l'optimisation et aux statistiques. Je contribue actuellement aux initiatives IA chez Ardian tout en poursuivant un double diplôme entre Centrale Lyon et KTH.",
+    "tagline": "Je travaille là où l'incertitude rencontre la rigueur, en construisant des modèles qui restent fiables bien au-delà du notebook.",
+    "getInTouch": "Me contacter",
+    "downloadResume": "Télécharger mon CV",
+
+    "facts": {
+      "focusLabel": "Expertise",
+      "focusValue": "Machine Learning · Optimisation · Statistiques",
+
+      "currentLabel": "Actuellement",
+      "currentValue": "Stagiaire Data Scientist — Ardian",
+
+      "educationLabel": "Formation",
+      "educationValue": "Centrale Lyon × KTH",
+
+      "locationLabel": "Paris, France"
+    }
   },
+
+  "nav": {
+    "home": "ACCUEIL",
+    "about": "À PROPOS",
+    "experience": "EXPÉRIENCE",
+    "projects": "PROJETS",
+    "contact": "CONTACT"
+  },
+
   "about": {
     "sectionTitle": "Formation",
+
+    "lede": "Formée à naviguer entre l'ingénierie, les statistiques appliquées et l'intelligence artificielle, je transforme des problématiques complexes en solutions robustes, interprétables et exploitables.",
+
+    "stats": {
+      "institutionsLabel": "Établissements",
+      "institutionsValue": "03",
+
+      "countriesLabel": "Pays d'études",
+      "countriesValue": "03",
+
+      "doubleDegreeLabel": "Double diplôme — Ingénierie & Data Science",
+      "doubleDegreeValue": "01"
+    },
+
     "education": {
       "centrale": {
-        "program": "Programme ingénieur généraliste",
-        "details": "Machine learning, analyse de données et reconnaissance de formes, algorithmes et raisonnement, programmation d'interfaces graphiques en C++"
+        "program": "Cycle Ingénieur Généraliste",
+        "details": "Machine Learning, Analyse de données et reconnaissance de formes, Algorithmes et raisonnement, Développement d'interfaces graphiques en C++"
       },
       "kth": {
-        "program": "Double diplôme — M.Sc. Applied and Computational Mathematics (parcours Data Science)",
-        "details": "Apprentissage statistique, analyse de séries temporelles, deep learning en data science, régression"
+        "program": "Double diplôme — Master en Mathématiques Appliquées et Calcul Scientifique (parcours Data Science)",
+        "details": "Apprentissage statistique, Séries temporelles, Deep Learning pour la Data Science, Analyse de régression"
       },
       "lycee": {
-        "program": "Formation intensive en mathématiques et physique (CPGE), MPSI–MP*"
+        "program": "Classe préparatoire aux grandes écoles (CPGE), MPSI–MP*"
       }
     }
   },
+
   "experience": {
     "sectionTitle": "Expérience",
+
+    "stackLabel": "Technologies",
+
     "role": "Junior Data Analyst",
+
     "bullets": {
-      "dataPipelines": "Nettoyé et automatisé des pipelines de données d’enquêtes alumni à grande échelle avec Python et Streamlit",
-      "nlpPreprocessing": "Conçu des pipelines de prétraitement NLP avec regex, fuzzy matching et des embeddings basés sur des transformers",
-      "insertml": "Contribué à InsertML, un projet data science avec Mazars, pour prédire les trajectoires professionnelles des alumni",
-      "eda": "Mené une analyse exploratoire approfondie et du feature engineering pour soutenir la modélisation et les insights stratégiques",
-      "delivery": "Livré du code prêt pour la production avec Git, CI/CD, pytest et des outils de qualité de code"
+      "dataPipelines": "Nettoyage et automatisation de pipelines de données d'enquêtes alumni à grande échelle avec Python et Streamlit",
+      "nlpPreprocessing": "Conception de pipelines de prétraitement NLP utilisant regex, fuzzy matching et embeddings basés sur des transformers",
+      "insertml": "Contribution au projet de data science InsertML avec Mazars pour prédire les parcours professionnels des alumni",
+      "eda": "Réalisation d'analyses exploratoires approfondies et de feature engineering pour soutenir les modèles et la prise de décision",
+      "delivery": "Livraison de code prêt pour la production avec Git, CI/CD, pytest et outils de qualité logicielle"
     }
   },
+
   "projects": {
     "sectionTitle": "Projets",
+
+    "intro": "Une sélection de projets illustrant mon parcours, de la recherche et de la modélisation jusqu'au déploiement d'applications interactives.",
+
     "items": {
       "fracture": {
-        "title": "Détection de fractures osseuses — Computer Vision",
+        "title": "Détection de fractures osseuses — Vision par ordinateur",
         "bullets": {
-          "modeling": "Développé des modèles CNN et SVM pour le diagnostic automatisé des fractures",
-          "preprocessing": "Conçu un pipeline de prétraitement (inpainting, recadrage, normalisation)",
-          "augmentation": "Amélioré la robustesse grâce à l’augmentation de données"
+          "modeling": "Développement de modèles CNN et SVM pour le diagnostic automatique de fractures",
+          "preprocessing": "Conception d'un pipeline de prétraitement (inpainting, recadrage, normalisation)",
+          "augmentation": "Amélioration de la robustesse grâce à l'augmentation de données"
         }
       },
+
       "rag": {
-        "title": "Chatbot RAG sur PDF (Assistant étudiant)",
+        "title": "Chatbot RAG pour PDF (Assistant étudiant)",
         "bullets": {
-          "rag": "Développé un système de Retrieval-Augmented Generation pour répondre aux questions à partir de PDF importés par l’utilisateur",
-          "faiss": "Implémenté l’analyse documentaire, le découpage en segments et la recherche sémantique avec FAISS",
-          "llm": "Intégré un LLM pour générer des réponses contextualisées avec citations des sources",
-          "streamlit": "Créé une interface web interactive avec Streamlit"
+          "rag": "Développement d'un système Retrieval-Augmented Generation répondant aux questions à partir de PDF importés",
+          "faiss": "Implémentation du parsing, du découpage des documents et de la recherche sémantique avec FAISS",
+          "llm": "Intégration d'un LLM pour générer des réponses contextualisées avec citations des sources",
+          "streamlit": "Développement d'une interface web interactive avec Streamlit"
         }
       },
+
       "survival": {
-        "title": "Analyse de survie pour la leucémie myéloïde aiguë",
+        "title": "Analyse de survie pour la leucémie aiguë myéloïde",
         "bullets": {
-          "challenge": "Challenge Data ENS by QRT",
-          "modeling": "Appliqué de la modélisation statistique pour la prédiction du risque et l’aide à la décision",
+          "challenge": "Challenge Data ENS organisé par QRT",
+          "modeling": "Application de modèles statistiques pour la prédiction du risque et l'aide à la décision",
           "features": "Feature engineering sur des variables cliniques et génomiques"
         }
       },
+
       "transformers": {
-        "title": "Architectures Transformer et recherche NLP",
+        "title": "Architectures Transformers et recherche en NLP",
         "bullets": {
-          "sentiment": "Construit un modèle d’analyse de sentiment avec CamemBERT — 95,91 % de précision sur des avis de films en français",
-          "complexity": "Analysé les différences de complexité computationnelle entre les architectures Transformer et Mamba"
+          "sentiment": "Développement d'un modèle d'analyse de sentiments avec CamemBERT — 95,91 % de précision sur des critiques de films françaises",
+          "complexity": "Analyse de la complexité computationnelle des architectures Transformers et Mamba"
         }
       },
+
       "har": {
-        "title": "Reconnaissance d’activités humaines (capteurs portables)",
+        "title": "Reconnaissance d'activités humaines (capteurs portables)",
         "bullets": {
-          "preprocessing": "Conçu le prétraitement des signaux et le feature engineering dans le domaine temporel",
-          "models": "Entraîné et comparé des modèles de régression logistique, Random Forest et XGBoost"
+          "preprocessing": "Conception du prétraitement des signaux et du feature engineering temporel",
+          "models": "Entraînement et comparaison de modèles Logistic Regression, Random Forest et XGBoost"
         }
       }
     }
   },
+
   "contact": {
-    "sectionTitle": "Contact"
+    "sectionTitle": "Contact",
+
+    "lede": "Construisons quelque chose de précis ensemble.",
+
+    "sub": "Disponible pour des stages, des projets orientés recherche et des collaborations ambitieuses.",
+
+    "location": "Paris, France",
+
+    "links": {
+      "email": "Email",
+      "phone": "Téléphone",
+      "linkedin": "LinkedIn",
+      "github": "GitHub"
+    }
   }
 }
