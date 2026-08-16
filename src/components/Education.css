@@ -1,0 +1,122 @@
+.education-timeline {
+  position: relative;
+}
+
+.education-timeline::before {
+  content: '';
+  position: absolute;
+  top: 0.75rem;
+  bottom: 0.75rem;
+  left: 1rem;
+  width: 1px;
+  background: linear-gradient(
+    to bottom,
+    transparent,
+    var(--color-border-strong) 6%,
+    var(--color-border-strong) 94%,
+    transparent
+  );
+}
+
+.education-item {
+  display: grid;
+  grid-template-columns: 2rem minmax(0, 1fr);
+  gap: clamp(1rem, 2.5vw, 1.75rem);
+}
+
+.education-rail {
+  position: relative;
+  display: flex;
+  justify-content: center;
+}
+
+.education-marker {
+  position: relative;
+  z-index: 1;
+  width: 0.48rem;
+  height: 0.48rem;
+  margin-top: 0.55rem;
+  border-radius: 50%;
+  background: var(--color-accent);
+  box-shadow: 0 0 0 0.28rem var(--color-bg), 0 0 0 0.34rem var(--color-border-strong);
+}
+
+.education-content {
+  padding: 0 0 clamp(2.5rem, 5vw, 4rem);
+}
+
+.education-item:not(:last-child) .education-content {
+  border-bottom: 1px solid var(--color-border);
+}
+
+.education-item:not(:first-child) .education-content {
+  padding-top: clamp(2rem, 4vw, 3rem);
+}
+
+.education-item:not(:first-child) .education-marker {
+  margin-top: calc(clamp(2rem, 4vw, 3rem) + 0.55rem);
+}
+
+.education-header {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1.5rem;
+}
+
+.education-header h3 {
+  font-size: clamp(1.35rem, 2.2vw, 1.85rem);
+  font-weight: 650;
+  line-height: 1.2;
+  letter-spacing: -0.018em;
+  color: var(--color-text);
+}
+
+.education-period {
+  flex: 0 0 auto;
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  color: var(--color-text-faint);
+}
+
+.education-program {
+  margin-top: 0.55rem;
+  font-size: 1rem;
+  line-height: 1.55;
+  color: var(--color-text-muted);
+}
+
+.education-details {
+  max-width: 68rem;
+  margin-top: 0.7rem;
+  font-size: 0.86rem;
+  line-height: 1.65;
+  color: var(--color-text-faint);
+}
+
+@media (max-width: 640px) {
+  .education-item {
+    grid-template-columns: 1rem minmax(0, 1fr);
+    gap: 0.8rem;
+  }
+
+  .education-timeline::before {
+    left: 0.5rem;
+  }
+
+  .education-marker {
+    width: 0.44rem;
+    height: 0.44rem;
+    box-shadow: 0 0 0 0.22rem var(--color-bg), 0 0 0 0.28rem var(--color-border-strong);
+  }
+
+  .education-header {
+    align-items: flex-start;
+    flex-direction: column-reverse;
+    gap: 0.65rem;
+  }
+
+  .education-content {
+    padding-bottom: 2.5rem;
+  }
+}

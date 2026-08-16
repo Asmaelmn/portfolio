@@ -1,5 +1,6 @@
 import { useTranslation } from 'react-i18next';
 import { motion } from 'framer-motion';
+import { CalendarDays, MapPin } from 'lucide-react';
 import { sectionMotion } from '../motion';
 import './Experience.css';
 
@@ -17,33 +18,41 @@ function Experience() {
   const { t } = useTranslation();
 
   return (
-    <motion.section className="content-panel experience-panel" id="experience" {...sectionMotion}>
-      <div className="section-heading">
-        <p className="section-label">02</p>
+    <motion.section className="content-panel experience-panel" {...sectionMotion}>
+      <div className="section-heading" id="experience">
         <h2 className="section-title">{t('experience.sectionTitle')}</h2>
       </div>
 
-      <div className="experience-masthead">
-        <h3>{t('experience.role')}</h3>
-        <p className="experience-byline">
-          Galileo Global Education — Paris <span className="experience-dot">·</span> May – Aug. 2025
-        </p>
-      </div>
+      <div className="experience-timeline">
+        <div className="experience-rail" aria-hidden="true">
+          <span className="experience-marker" />
+        </div>
 
-      <div className="experience-body">
-        <ol className="experience-list">
-          {bulletKeys.map((key, index) => (
-            <li key={key}>
-              <span className="experience-list-index">{String(index + 1).padStart(2, '0')}</span>
-              <span>{t(key)}</span>
-            </li>
-          ))}
-        </ol>
+        <article className="experience-entry cursor-surface" data-cursor-surface>
+          <header className="experience-entry-header">
+            <h3>{t('experience.role')}</h3>
+            <p className="experience-company">Galileo Global Education</p>
+          </header>
 
-        <aside className="experience-stack">
-          <p className="experience-stack-label">{t('experience.stackLabel', 'Stack')}</p>
-          <p className="experience-stack-value">{stack.join(' · ')}</p>
-        </aside>
+          <div className="experience-meta">
+            <span>
+              <CalendarDays aria-hidden="true" size={16} strokeWidth={1.8} />
+              {t('experience.period')}
+            </span>
+            <span>
+              <MapPin aria-hidden="true" size={16} strokeWidth={1.8} />
+              {t('experience.location')}
+            </span>
+          </div>
+
+          <ul className="experience-list">
+            {bulletKeys.map((key) => <li key={key}>{t(key)}</li>)}
+          </ul>
+
+          <div className="experience-stack-list" aria-label={t('experience.stackLabel', 'Stack')}>
+            {stack.map((technology) => <span key={technology}>{technology}</span>)}
+          </div>
+        </article>
       </div>
     </motion.section>
   );

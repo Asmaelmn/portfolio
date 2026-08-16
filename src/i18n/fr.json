@@ -2,59 +2,57 @@
   "hero": {
     "name": "Asma El Mouhsine",
     "eyebrow": "Centrale Lyon × KTH Royal Institute of Technology",
+    "role": "Data Scientist",
     "intro": "Passionnée par le développement de systèmes intelligents grâce au machine learning, à l'optimisation et aux statistiques. Je contribue actuellement aux initiatives IA chez Ardian tout en poursuivant un double diplôme entre Centrale Lyon et KTH.",
-    "tagline": "Je travaille là où l'incertitude rencontre la rigueur, en construisant des modèles qui restent fiables bien au-delà du notebook.",
+    "availability": "À la recherche d'un CDI",
     "getInTouch": "Me contacter",
-    "downloadResume": "Télécharger mon CV",
-
-    "facts": {
-      "focusLabel": "Expertise",
-      "focusValue": "Machine Learning · Optimisation · Statistiques",
-
-      "currentLabel": "Actuellement",
-      "currentValue": "Stagiaire Data Scientist — Ardian",
-
-      "educationLabel": "Formation",
-      "educationValue": "Centrale Lyon × KTH",
-
-      "locationLabel": "Paris, France"
-    }
+    "downloadResume": "Télécharger mon CV"
   },
 
   "nav": {
-    "home": "ACCUEIL",
-    "about": "À PROPOS",
-    "experience": "EXPÉRIENCE",
-    "projects": "PROJETS",
-    "contact": "CONTACT"
+    "about": "À propos",
+    "education": "Formation",
+    "experience": "Expérience",
+    "projects": "Projets",
+    "contact": "Contact"
+  },
+
+  "controls": {
+    "language": "Langue",
+    "switchToLight": "Activer le thème clair",
+    "switchToDark": "Activer le thème sombre"
   },
 
   "about": {
-    "sectionTitle": "Formation",
-
-    "lede": "Formée à naviguer entre l'ingénierie, les statistiques appliquées et l'intelligence artificielle, je transforme des problématiques complexes en solutions robustes, interprétables et exploitables.",
-
-    "stats": {
-      "institutionsLabel": "Établissements",
-      "institutionsValue": "03",
-
-      "countriesLabel": "Pays d'études",
-      "countriesValue": "03",
-
-      "doubleDegreeLabel": "Double diplôme — Ingénierie & Data Science",
-      "doubleDegreeValue": "01"
+    "sectionTitle": "À propos",
+    "bio": {
+      "introduction": "Je suis étudiante ingénieure et data scientist en double diplôme entre Centrale Lyon et le KTH Royal Institute of Technology. Je m'intéresse au machine learning, aux statistiques appliquées, à l'optimisation et à la conception de produits data utiles.",
+      "experience": "Chez Galileo Global Education, j'ai automatisé des pipelines d'enquêtes alumni à grande échelle, conçu des workflows de prétraitement NLP et contribué à InsertML, un projet consacré à la prédiction des parcours professionnels des alumni.",
+      "objective": "J'aime transformer des problèmes complexes et incertains en systèmes fiables et je recherche actuellement un CDI en data science ou en machine learning."
     },
+    "skills": {
+      "title": "Compétences techniques",
+      "languages": "Langages",
+      "dataMachineLearning": "Data & Machine Learning",
+      "tools": "Outils & Technologies"
+    }
+  },
 
-    "education": {
+  "education": {
+    "sectionTitle": "Formation",
+    "items": {
       "centrale": {
+        "period": "2023 — Aujourd'hui",
         "program": "Cycle Ingénieur Généraliste",
         "details": "Machine Learning, Analyse de données et reconnaissance de formes, Algorithmes et raisonnement, Développement d'interfaces graphiques en C++"
       },
       "kth": {
+        "period": "2025 — Aujourd'hui",
         "program": "Double diplôme — Master en Mathématiques Appliquées et Calcul Scientifique (parcours Data Science)",
         "details": "Apprentissage statistique, Séries temporelles, Deep Learning pour la Data Science, Analyse de régression"
       },
       "lycee": {
+        "period": "2021 — 2023",
         "program": "Classe préparatoire aux grandes écoles (CPGE), MPSI–MP*"
       }
     }
@@ -66,6 +64,8 @@
     "stackLabel": "Technologies",
 
     "role": "Junior Data Analyst",
+    "period": "Mai — Août 2025",
+    "location": "Paris, France",
 
     "bullets": {
       "dataPipelines": "Nettoyage et automatisation de pipelines de données d'enquêtes alumni à grande échelle avec Python et Streamlit",
@@ -79,7 +79,13 @@
   "projects": {
     "sectionTitle": "Projets",
 
-    "intro": "Une sélection de projets illustrant mon parcours, de la recherche et de la modélisation jusqu'au déploiement d'applications interactives.",
+    "technologies": "Technologies utilisées",
+
+    "categories": {
+      "academic": "Académique",
+      "product": "Produit / IA",
+      "research": "Recherche"
+    },
 
     "items": {
       "fracture": {
@@ -131,10 +137,7 @@
   "contact": {
     "sectionTitle": "Contact",
 
-    "lede": "Construisons quelque chose de précis ensemble.",
-
-    "sub": "Disponible pour des stages, des projets orientés recherche et des collaborations ambitieuses.",
-
+    "sub": "À la recherche d'un CDI à la croisée de la data, de l'ingénierie et de produits utiles.",
     "location": "Paris, France",
 
     "links": {

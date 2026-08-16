@@ -1,53 +1,91 @@
+import { useEffect, type MouseEvent } from 'react'
 import { useTranslation } from 'react-i18next'
 import './App.css'
 import Hero from './components/Hero'
 import About from './components/About'
+import Education from './components/Education'
 import Experience from './components/Experience'
 import Projects from './components/Projects'
 import Contact from './components/Contact'
+import ThemeToggle from './components/ThemeToggle'
+import { useCursorEffects } from './hooks/useCursorEffects'
 
 function App() {
   const { t, i18n } = useTranslation()
   const currentLanguage = i18n.resolvedLanguage ?? i18n.language ?? 'en'
+  useCursorEffects()
 
-  const toggleLanguage = () => {
-    void i18n.changeLanguage(currentLanguage.startsWith('fr') ? 'en' : 'fr')
+  useEffect(() => {
+    document.documentElement.lang = currentLanguage.startsWith('fr') ? 'fr' : 'en'
+  }, [currentLanguage])
+
+  const setLanguage = (language: 'fr' | 'en') => {
+    void i18n.changeLanguage(language)
+  }
+
+  const navigateTo = (event: MouseEvent<HTMLAnchorElement>, sectionId: string) => {
+    if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return
+
+    event.preventDefault()
+
+    const target = document.getElementById(sectionId)
+    if (!target) return
+
+    const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches
+    const offset = window.innerWidth <= 640 ? 20 : 32
+    const top = sectionId === 'home'
+      ? 0
+      : Math.max(0, window.scrollY + target.getBoundingClientRect().top - offset)
+
+    window.history.pushState(null, '', `#${sectionId}`)
+    window.scrollTo({ top, behavior: prefersReducedMotion ? 'auto' : 'smooth' })
   }
 
   return (
-    <div className="min-h-screen overflow-x-hidden bg-[#070B16] text-[#EEF3FB]">
-      <div className="ambient ambient-left" aria-hidden="true" />
-      <div className="ambient ambient-right" aria-hidden="true" />
-      <header className="grid h-[90px] w-full grid-cols-[1fr_auto_1fr] items-center px-6 text-[#D4DBEA] md:px-10 lg:px-16">
-        <a
-          className="justify-self-start text-[0.72rem] font-medium uppercase tracking-[0.42em] text-[#D4DBEA]/90 transition duration-200 hover:opacity-70"
-          href="#home"
-        >
-          Asma El Mouhsine
-        </a>
-        <nav
-          className="hidden items-center justify-center gap-8 text-[0.76rem] font-medium uppercase tracking-[0.35em] text-[#B9C6DA] md:flex lg:gap-12"
-          aria-label="Primary"
-        >
-          <a className="transition duration-200 hover:opacity-60 hover:underline hover:underline-offset-[10px]" href="#home">{t('nav.home')}</a>
-          <a className="transition duration-200 hover:opacity-60 hover:underline hover:underline-offset-[10px]" href="#about">{t('nav.about')}</a>
-          <a className="transition duration-200 hover:opacity-60 hover:underline hover:underline-offset-[10px]" href="#experience">{t('nav.experience')}</a>
-          <a className="transition duration-200 hover:opacity-60 hover:underline hover:underline-offset-[10px]" href="#projects">{t('nav.projects')}</a>
-          <a className="transition duration-200 hover:opacity-60 hover:underline hover:underline-offset-[10px]" href="#contact">{t('nav.contact')}</a>
-        </nav>
-        <button
-          type="button"
-          className="justify-self-end text-[0.76rem] font-medium uppercase tracking-[0.35em] text-[#D4DBEA]/90 transition duration-200 hover:opacity-70"
-          onClick={toggleLanguage}
-          aria-label={currentLanguage.startsWith('fr') ? 'Switch to English' : 'Passer en français'}
-          title={currentLanguage.startsWith('fr') ? 'English' : 'Français'}
-        >
-          FR / EN
-        </button>
-      </header>
-      <main className="mx-auto w-full max-w-[1600px] px-6 md:px-10 lg:px-16">
+    <div className="app-shell">
+      <div id="home" className="hero-shell cursor-surface" data-cursor-surface>
+        <header className="site-header">
+          <a className="brand-mark" href="#home" aria-label="Asma El Mouhsine — home" onClick={(event) => navigateTo(event, 'home')}>
+            AE
+          </a>
+
+          <nav className="site-nav" aria-label="Primary navigation">
+            <a href="#about" onClick={(event) => navigateTo(event, 'about')}>{t('nav.about')}</a>
+            <a href="#education" onClick={(event) => navigateTo(event, 'education')}>{t('nav.education')}</a>
+            <a href="#experience" onClick={(event) => navigateTo(event, 'experience')}>{t('nav.experience')}</a>
+            <a href="#projects" onClick={(event) => navigateTo(event, 'projects')}>{t('nav.projects')}</a>
+            <a href="#contact" onClick={(event) => navigateTo(event, 'contact')}>{t('nav.contact')}</a>
+          </nav>
+
+          <div className="header-controls">
+            <div className="language-switch" role="group" aria-label={t('controls.language')}>
+              {(['fr', 'en'] as const).map((language) => {
+                const isActive = currentLanguage.startsWith(language)
+
+                return (
+                  <button
+                    key={language}
+                    type="button"
+                    className={isActive ? 'language-option is-active' : 'language-option'}
+                    onClick={() => setLanguage(language)}
+                    aria-pressed={isActive}
+                    lang={language}
+                  >
+                    {language.toUpperCase()}
+                  </button>
+                )
+              })}
+            </div>
+            <ThemeToggle />
+          </div>
+        </header>
+
         <Hero />
+      </div>
+
+      <main className="page-content">
         <About />
+        <Education />
         <Experience />
         <Projects />
         <Contact />

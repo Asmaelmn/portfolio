@@ -1,77 +1,50 @@
-# React + TypeScript + Vite
+# Asma El Mouhsine — Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A bilingual, responsive portfolio for data scientist Asma El Mouhsine. The site presents her profile, education, experience, selected projects, and contact details in an aubergine visual system with light and dark themes.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- English and French content with saved language preference
+- Animated light/dark theme switch with saved theme preference
+- Responsive single-page layout and precise section navigation
+- Subtle cursor glow, interactive borders, and magnetic buttons
+- Reduced-motion support and semantic section structure
+- Downloadable CV entry point and direct contact links
 
-## React Compiler
+## Stack
 
-The React Compiler is enabled on this template. See [this documentation](https://react.dev/learn/react-compiler) for more information.
+- React 19 and TypeScript
+- Vite 8 with React Compiler
+- Framer Motion
+- i18next and react-i18next
+- Figtree and IBM Plex Mono via Fontsource
+- Lucide and React Icons
 
-Note: This will impact Vite dev & build performances.
+## Local development
 
-## Expanding the ESLint configuration
+Node.js 20.19 or newer is required.
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
-
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
-
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-
+```bash
+npm ci
+npm run dev
 ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+Vite prints the local URL when the development server starts. The default is usually `http://localhost:5173`.
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+## Available commands
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-
+```bash
+npm run dev      # Start the development server
+npm run lint     # Run ESLint
+npm run build    # Type-check and create the production build
+npm run preview  # Preview the production build locally
 ```
+
+## Content updates
+
+- Edit English copy in `src/i18n/en.json` and French copy in `src/i18n/fr.json`.
+- Update contact destinations in `src/components/Contact.tsx`.
+- Replace `public/resume.pdf` with the final CV before deployment; the committed file is only a placeholder.
+- Adjust colors, typography, and shared spacing in `src/styles/tokens.css`.
+
+Production files are generated in `dist/` by `npm run build` and are not committed.

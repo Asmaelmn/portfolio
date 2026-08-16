@@ -6,13 +6,15 @@ import './Projects.css';
 type Project = {
   titleKey: string;
   descriptionKeys: string[];
-  category: string;
+  categoryKey: string;
+  tags: string[];
 };
 
 const projects: Project[] = [
   {
     titleKey: 'projects.items.fracture.title',
-    category: 'Academic',
+    categoryKey: 'projects.categories.academic',
+    tags: ['CNN', 'SVM', 'Computer Vision'],
     descriptionKeys: [
       'projects.items.fracture.bullets.modeling',
       'projects.items.fracture.bullets.preprocessing',
@@ -21,7 +23,8 @@ const projects: Project[] = [
   },
   {
     titleKey: 'projects.items.rag.title',
-    category: 'Product / AI',
+    categoryKey: 'projects.categories.product',
+    tags: ['RAG', 'FAISS', 'LLM', 'Streamlit'],
     descriptionKeys: [
       'projects.items.rag.bullets.rag',
       'projects.items.rag.bullets.faiss',
@@ -31,7 +34,8 @@ const projects: Project[] = [
   },
   {
     titleKey: 'projects.items.survival.title',
-    category: 'Research',
+    categoryKey: 'projects.categories.research',
+    tags: ['Survival Analysis', 'Feature Engineering'],
     descriptionKeys: [
       'projects.items.survival.bullets.challenge',
       'projects.items.survival.bullets.modeling',
@@ -40,7 +44,8 @@ const projects: Project[] = [
   },
   {
     titleKey: 'projects.items.transformers.title',
-    category: 'Research',
+    categoryKey: 'projects.categories.research',
+    tags: ['CamemBERT', 'Transformers', 'Mamba'],
     descriptionKeys: [
       'projects.items.transformers.bullets.sentiment',
       'projects.items.transformers.bullets.complexity',
@@ -48,7 +53,8 @@ const projects: Project[] = [
   },
   {
     titleKey: 'projects.items.har.title',
-    category: 'Academic',
+    categoryKey: 'projects.categories.academic',
+    tags: ['XGBoost', 'Signal Processing', 'ML'],
     descriptionKeys: [
       'projects.items.har.bullets.preprocessing',
       'projects.items.har.bullets.models',
@@ -60,20 +66,16 @@ function Projects() {
   const { t } = useTranslation();
 
   return (
-    <motion.section className="content-panel projects-panel" id="projects" {...sectionMotion}>
-      <div className="section-heading">
-        <p className="section-label">03</p>
+    <motion.section className="content-panel projects-panel" {...sectionMotion}>
+      <div className="section-heading" id="projects">
         <h2 className="section-title">{t('projects.sectionTitle')}</h2>
       </div>
 
-      <p className="projects-intro">
-        {t('projects.intro', 'A selected set of projects, from first model to shipped interface.')}
-      </p>
-
       <div className="projects-list">
         {projects.map((project, index) => (
-          <motion.div
-            className="project-row"
+          <motion.article
+            className="project-row cursor-surface"
+            data-cursor-surface
             key={project.titleKey}
             initial={{ opacity: 0, y: 24 }}
             whileInView={{ opacity: 1, y: 0 }}
@@ -81,8 +83,7 @@ function Projects() {
             transition={{ duration: 0.7, ease: [0.22, 1, 0.36, 1], delay: index * 0.05 }}
           >
             <div className="project-meta">
-              <span className="project-index">{String(index + 1).padStart(2, '0')}</span>
-              <span className="project-category">{project.category}</span>
+              <span className="project-category">{t(project.categoryKey)}</span>
             </div>
             <div className="project-content">
               <h3>{t(project.titleKey)}</h3>
@@ -91,8 +92,11 @@ function Projects() {
                   <li key={lineKey}>{t(lineKey)}</li>
                 ))}
               </ul>
+              <div className="project-tags" aria-label={t('projects.technologies')}>
+                {project.tags.map((tag) => <span key={tag}>{tag}</span>)}
+              </div>
             </div>
-          </motion.div>
+          </motion.article>
         ))}
       </div>
     </motion.section>

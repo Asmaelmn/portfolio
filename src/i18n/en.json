@@ -2,59 +2,57 @@
   "hero": {
     "name": "Asma El Mouhsine",
     "eyebrow": "Centrale Lyon × KTH Royal Institute of Technology",
+    "role": "Data Scientist",
     "intro": "Passionate about building intelligent systems through machine learning, optimization and statistics. Currently contributing to AI initiatives at Ardian while pursuing a double degree between Centrale Lyon and KTH.",
-    "tagline": "I work where uncertainty meets rigor — building models that hold up outside the notebook.",
-    "getInTouch": "Get in touch",
-    "downloadResume": "Download my CV",
-
-    "facts": {
-      "focusLabel": "Focus",
-      "focusValue": "Machine Learning · Optimization · Statistics",
-
-      "currentLabel": "Currently",
-      "currentValue": "Data Scientist Intern — Ardian",
-
-      "educationLabel": "Education",
-      "educationValue": "Centrale Lyon × KTH",
-
-      "locationLabel": "Paris, France"
-    }
+    "availability": "Looking for a full-time role",
+    "getInTouch": "Contact me",
+    "downloadResume": "Download my CV"
   },
 
   "nav": {
-    "home": "HOME",
-    "about": "ABOUT",
-    "experience": "EXPERIENCE",
-    "projects": "PROJECTS",
-    "contact": "CONTACT"
+    "about": "About",
+    "education": "Education",
+    "experience": "Experience",
+    "projects": "Projects",
+    "contact": "Contact"
+  },
+
+  "controls": {
+    "language": "Language",
+    "switchToLight": "Switch to light theme",
+    "switchToDark": "Switch to dark theme"
   },
 
   "about": {
-    "sectionTitle": "Education",
-
-    "lede": "Trained to move fluidly between rigorous engineering and applied statistics, I turn complex problems into clear, usable systems.",
-
-    "stats": {
-      "institutionsLabel": "Institutions",
-      "institutionsValue": "03",
-
-      "countriesLabel": "Countries studied in",
-      "countriesValue": "03",
-
-      "doubleDegreeLabel": "Double degree — Engineering + Data Science",
-      "doubleDegreeValue": "01"
+    "sectionTitle": "About",
+    "bio": {
+      "introduction": "I'm an engineering student and data scientist completing a double degree between Centrale Lyon and KTH Royal Institute of Technology. My interests span machine learning, applied statistics, optimization, and the design of useful data products.",
+      "experience": "At Galileo Global Education, I automated large-scale alumni survey pipelines, built NLP preprocessing workflows, and contributed to InsertML, a project focused on predicting alumni career outcomes.",
+      "objective": "I enjoy turning complex, uncertain problems into reliable systems and am currently looking for a full-time role in data science or machine learning."
     },
+    "skills": {
+      "title": "Technical skills",
+      "languages": "Languages",
+      "dataMachineLearning": "Data & Machine Learning",
+      "tools": "Tools & Technologies"
+    }
+  },
 
-    "education": {
+  "education": {
+    "sectionTitle": "Education",
+    "items": {
       "centrale": {
+        "period": "2023 — Present",
         "program": "General Engineering Program",
         "details": "Machine Learning, Data Analysis and Pattern Recognition, Algorithms and Reasoning, GUI Programming in C++"
       },
       "kth": {
+        "period": "2025 — Present",
         "program": "Double Degree — M.Sc. Applied and Computational Mathematics (Data Science track)",
         "details": "Statistical Learning, Time Series Analysis, Deep Learning in Data Science, Regression Analysis"
       },
       "lycee": {
+        "period": "2021 — 2023",
         "program": "Intensive training in mathematics and physics (CPGE), MPSI–MP*"
       }
     }
@@ -66,6 +64,8 @@
     "stackLabel": "Stack",
 
     "role": "Junior Data Analyst",
+    "period": "May — Aug. 2025",
+    "location": "Paris, France",
 
     "bullets": {
       "dataPipelines": "Cleaned and automated large-scale alumni survey data pipelines using Python and Streamlit",
@@ -79,7 +79,13 @@
   "projects": {
     "sectionTitle": "Projects",
 
-    "intro": "A selected set of projects, from first model to shipped interface.",
+    "technologies": "Technologies used",
+
+    "categories": {
+      "academic": "Academic",
+      "product": "Product / AI",
+      "research": "Research"
+    },
 
     "items": {
       "fracture": {
@@ -131,10 +137,7 @@
   "contact": {
     "sectionTitle": "Contact",
 
-    "lede": "Let's build something precise together.",
-
-    "sub": "Open to internships, research-oriented projects, and thoughtful collaborations.",
-
+    "sub": "Looking for a full-time role where data, engineering and useful products meet.",
     "location": "Paris, France",
 
     "links": {
