@@ -1,23 +1,26 @@
-import { useEffect, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
+import { useTranslation } from 'react-i18next';
 
-const formatter = new Intl.DateTimeFormat('fr-FR', {
-  timeZone: 'Europe/Paris',
-  hour: '2-digit',
-  minute: '2-digit',
-});
-
-/**
- * Live, ticking local time in Paris. Used as a small, functional
- * signature detail (not decoration) — it bookends the site: it opens
- * the Hero and closes the Contact section.
- */
 export function useParisTime(): string {
+  const { i18n } = useTranslation();
+  const locale = i18n.resolvedLanguage?.startsWith('fr') ? 'fr-FR' : 'en-GB';
+  const formatter = useMemo(
+    () => new Intl.DateTimeFormat(locale, {
+      timeZone: 'Europe/Paris',
+      hour: '2-digit',
+      minute: '2-digit',
+    }),
+    [locale],
+  );
   const [time, setTime] = useState(() => formatter.format(new Date()));
 
   useEffect(() => {
-    const id = window.setInterval(() => setTime(formatter.format(new Date())), 1000);
-    return () => window.clearInterval(id);
-  }, []);
+    const updateTime = () => setTime(formatter.format(new Date()));
+    updateTime();
+
+    const intervalId = window.setInterval(updateTime, 1000);
+    return () => window.clearInterval(intervalId);
+  }, [formatter]);
 
   return time;
 }

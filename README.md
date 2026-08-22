@@ -44,7 +44,7 @@ npm run preview  # Preview the production build locally
 
 - Edit English copy in `src/i18n/en.json` and French copy in `src/i18n/fr.json`.
 - Update contact destinations in `src/components/Contact.tsx`.
-- Replace `public/resume.pdf` with the final CV before deployment; the committed file is only a placeholder.
+- The downloadable CV is stored at `public/resume.pdf`.
 - Adjust colors, typography, and shared spacing in `src/styles/tokens.css`.
 
 Production files are generated in `dist/` by `npm run build` and are not committed.

@@ -1,10 +1,22 @@
 {
+  "meta": {
+    "title": "Asma El Mouhsine — Data Scientist",
+    "description": "Portfolio d’Asma El Mouhsine, data scientist spécialisée en machine learning, optimisation et statistiques appliquées.",
+    "socialDescription": "Data science, machine learning, formation, expériences et sélection de projets."
+  },
+
+  "accessibility": {
+    "home": "Asma El Mouhsine — accueil",
+    "primaryNavigation": "Navigation principale",
+    "mobileNavigation": "Navigation mobile"
+  },
+
   "hero": {
     "name": "Asma El Mouhsine",
     "eyebrow": "Centrale Lyon × KTH Royal Institute of Technology",
-    "role": "Data Scientist",
-    "intro": "Passionnée par le développement de systèmes intelligents grâce au machine learning, à l'optimisation et aux statistiques. Je contribue actuellement aux initiatives IA chez Ardian tout en poursuivant un double diplôme entre Centrale Lyon et KTH.",
-    "availability": "À la recherche d'un CDI",
+    "role": "Data scientist chez Ardian",
+    "intro": "Passionnée par le développement de systèmes intelligents grâce au machine learning, à l’optimisation et aux statistiques. Je poursuis actuellement un double diplôme entre Centrale Lyon et KTH.",
+    "availability": "À la recherche d’un CDI",
     "getInTouch": "Me contacter",
     "downloadResume": "Télécharger mon CV"
   },
@@ -20,21 +32,23 @@
   "controls": {
     "language": "Langue",
     "switchToLight": "Activer le thème clair",
-    "switchToDark": "Activer le thème sombre"
+    "switchToDark": "Activer le thème sombre",
+    "openMenu": "Ouvrir le menu",
+    "closeMenu": "Fermer le menu"
   },
 
   "about": {
     "sectionTitle": "À propos",
     "bio": {
-      "introduction": "Je suis étudiante ingénieure et data scientist en double diplôme entre Centrale Lyon et le KTH Royal Institute of Technology. Je m'intéresse au machine learning, aux statistiques appliquées, à l'optimisation et à la conception de produits data utiles.",
-      "experience": "Chez Galileo Global Education, j'ai automatisé des pipelines d'enquêtes alumni à grande échelle, conçu des workflows de prétraitement NLP et contribué à InsertML, un projet consacré à la prédiction des parcours professionnels des alumni.",
-      "objective": "J'aime transformer des problèmes complexes et incertains en systèmes fiables et je recherche actuellement un CDI en data science ou en machine learning."
+      "introduction": "Je suis étudiante ingénieure et data scientist en double diplôme entre Centrale Lyon et KTH Royal Institute of Technology. Je m’intéresse au machine learning, aux statistiques appliquées, à l’optimisation et à la conception de produits data utiles.",
+      "experience": "Chez Galileo Global Education, j’ai automatisé des pipelines d’enquêtes auprès des alumni à grande échelle, conçu des workflows de prétraitement NLP et contribué à InsertML, un projet consacré à la prédiction des parcours professionnels des diplômés.",
+      "objective": "J’aime transformer des problèmes complexes et incertains en systèmes fiables et je recherche actuellement un CDI en data science ou en machine learning."
     },
     "skills": {
       "title": "Compétences techniques",
       "languages": "Langages",
-      "dataMachineLearning": "Data & Machine Learning",
-      "tools": "Outils & Technologies"
+      "dataMachineLearning": "Données et apprentissage automatique",
+      "tools": "Outils et technologies"
     }
   },
 
@@ -42,93 +56,106 @@
     "sectionTitle": "Formation",
     "items": {
       "centrale": {
-        "period": "2023 — Aujourd'hui",
-        "program": "Cycle Ingénieur Généraliste",
-        "details": "Machine Learning, Analyse de données et reconnaissance de formes, Algorithmes et raisonnement, Développement d'interfaces graphiques en C++"
+        "period": "2023–aujourd’hui",
+        "program": "Cycle ingénieur généraliste",
+        "details": "Apprentissage automatique, analyse de données et reconnaissance de formes, algorithmes et raisonnement, développement d’interfaces graphiques en C++"
       },
       "kth": {
-        "period": "2025 — Aujourd'hui",
-        "program": "Double diplôme — Master en Mathématiques Appliquées et Calcul Scientifique (parcours Data Science)",
-        "details": "Apprentissage statistique, Séries temporelles, Deep Learning pour la Data Science, Analyse de régression"
+        "period": "2025–aujourd’hui",
+        "program": "Double diplôme — M.Sc. en mathématiques appliquées et calcul scientifique (parcours data science)",
+        "details": "Apprentissage statistique, séries temporelles, apprentissage profond appliqué à la data science, analyse de régression"
       },
       "lycee": {
-        "period": "2021 — 2023",
-        "program": "Classe préparatoire aux grandes écoles (CPGE), MPSI–MP*"
+        "period": "2021–2023",
+        "program": "Classe préparatoire aux grandes écoles (CPGE), filière MPSI–MP*"
       }
     }
   },
 
   "experience": {
     "sectionTitle": "Expérience",
-
     "stackLabel": "Technologies",
-
-    "role": "Junior Data Analyst",
-    "period": "Mai — Août 2025",
-    "location": "Paris, France",
-
-    "bullets": {
-      "dataPipelines": "Nettoyage et automatisation de pipelines de données d'enquêtes alumni à grande échelle avec Python et Streamlit",
-      "nlpPreprocessing": "Conception de pipelines de prétraitement NLP utilisant regex, fuzzy matching et embeddings basés sur des transformers",
-      "insertml": "Contribution au projet de data science InsertML avec Mazars pour prédire les parcours professionnels des alumni",
-      "eda": "Réalisation d'analyses exploratoires approfondies et de feature engineering pour soutenir les modèles et la prise de décision",
-      "delivery": "Livraison de code prêt pour la production avec Git, CI/CD, pytest et outils de qualité logicielle"
+    "items": {
+      "ardian": {
+        "role": "Stagiaire data scientist",
+        "period": "sept. 2026–aujourd’hui",
+        "location": "Paris, France",
+        "summary": "Contribution à des initiatives de data science et d’intelligence artificielle chez Ardian.",
+        "technologies": {
+          "dataScience": "Data science",
+          "ai": "IA"
+        }
+      },
+      "galileo": {
+        "role": "Analyste de données junior",
+        "period": "mai–août 2025",
+        "location": "Paris, France",
+        "bullets": {
+          "dataPipelines": "Nettoyage et automatisation de pipelines de données issus d’enquêtes auprès des alumni à grande échelle avec Python et Streamlit.",
+          "nlpPreprocessing": "Conception de pipelines de prétraitement NLP utilisant des expressions régulières, du rapprochement approximatif et des représentations vectorielles issues de transformers.",
+          "insertml": "Contribution à InsertML, un projet de data science développé avec Mazars pour prédire les parcours professionnels des alumni.",
+          "eda": "Réalisation d’analyses exploratoires approfondies et d’ingénierie des variables pour soutenir la modélisation et la prise de décision.",
+          "delivery": "Livraison de code prêt pour la production avec Git, CI/CD, pytest et des outils de qualité logicielle."
+        }
+      }
     }
   },
 
   "projects": {
     "sectionTitle": "Projets",
-
     "technologies": "Technologies utilisées",
-
+    "visuals": {
+      "accuracy": "précision",
+      "accuracyValue": "95,91 %"
+    },
     "categories": {
       "academic": "Académique",
       "product": "Produit / IA",
       "research": "Recherche"
     },
-
     "items": {
       "fracture": {
         "title": "Détection de fractures osseuses — Vision par ordinateur",
+        "summary": "Un pipeline de vision par ordinateur combinant CNN, SVM, prétraitement ciblé et augmentation de données.",
         "bullets": {
-          "modeling": "Développement de modèles CNN et SVM pour le diagnostic automatique de fractures",
-          "preprocessing": "Conception d'un pipeline de prétraitement (inpainting, recadrage, normalisation)",
-          "augmentation": "Amélioration de la robustesse grâce à l'augmentation de données"
+          "modeling": "Développement de modèles CNN et SVM pour le diagnostic automatique de fractures.",
+          "preprocessing": "Conception d’un pipeline de prétraitement utilisant la reconstruction d’images, le recadrage et la normalisation.",
+          "augmentation": "Amélioration de la robustesse grâce à l’augmentation de données."
         }
       },
-
       "rag": {
-        "title": "Chatbot RAG pour PDF (Assistant étudiant)",
+        "title": "Chatbot RAG pour PDF (assistant étudiant)",
+        "summary": "Un assistant PDF combinant recherche sémantique et LLM pour fournir des réponses contextualisées et sourcées.",
         "bullets": {
-          "rag": "Développement d'un système Retrieval-Augmented Generation répondant aux questions à partir de PDF importés",
-          "faiss": "Implémentation du parsing, du découpage des documents et de la recherche sémantique avec FAISS",
-          "llm": "Intégration d'un LLM pour générer des réponses contextualisées avec citations des sources",
-          "streamlit": "Développement d'une interface web interactive avec Streamlit"
+          "rag": "Développement d’un système de génération augmentée par récupération (RAG) répondant aux questions à partir de PDF importés.",
+          "faiss": "Implémentation de l’analyse, du découpage des documents et de la recherche sémantique avec FAISS.",
+          "llm": "Intégration d’un LLM pour générer des réponses contextualisées avec citations des sources.",
+          "streamlit": "Développement d’une interface web interactive avec Streamlit."
         }
       },
-
       "survival": {
         "title": "Analyse de survie pour la leucémie aiguë myéloïde",
+        "summary": "Modélisation du risque à partir de données cliniques et génomiques pour le challenge de data science ENS × QRT.",
         "bullets": {
-          "challenge": "Challenge Data ENS organisé par QRT",
-          "modeling": "Application de modèles statistiques pour la prédiction du risque et l'aide à la décision",
-          "features": "Feature engineering sur des variables cliniques et génomiques"
+          "challenge": "Participation au challenge de data science de l’ENS organisé par QRT.",
+          "modeling": "Application de modèles statistiques pour la prédiction du risque et l’aide à la décision.",
+          "features": "Ingénierie des variables cliniques et génomiques."
         }
       },
-
       "transformers": {
-        "title": "Architectures Transformers et recherche en NLP",
+        "title": "Architectures Transformer et recherche en traitement automatique du langage",
+        "summary": "Analyse de sentiments en français avec CamemBERT et étude comparative de l’efficacité des architectures Transformer et Mamba.",
         "bullets": {
-          "sentiment": "Développement d'un modèle d'analyse de sentiments avec CamemBERT — 95,91 % de précision sur des critiques de films françaises",
-          "complexity": "Analyse de la complexité computationnelle des architectures Transformers et Mamba"
+          "sentiment": "Développement d’un modèle d’analyse de sentiments avec CamemBERT, atteignant 95,91 % de précision sur des critiques de films françaises.",
+          "complexity": "Analyse des différences de complexité computationnelle entre les architectures Transformer et Mamba."
         }
       },
-
       "har": {
-        "title": "Reconnaissance d'activités humaines (capteurs portables)",
+        "title": "Reconnaissance d’activités humaines (capteurs portables)",
+        "summary": "Classification d’activités à partir de signaux de capteurs portables, de caractéristiques temporelles et de modèles ensemblistes.",
         "bullets": {
-          "preprocessing": "Conception du prétraitement des signaux et du feature engineering temporel",
-          "models": "Entraînement et comparaison de modèles Logistic Regression, Random Forest et XGBoost"
+          "preprocessing": "Conception du prétraitement des signaux et de l’ingénierie de caractéristiques temporelles.",
+          "models": "Entraînement et comparaison de modèles de régression logistique, de forêt aléatoire et de XGBoost."
         }
       }
     }
@@ -136,12 +163,10 @@
 
   "contact": {
     "sectionTitle": "Contact",
-
-    "sub": "À la recherche d'un CDI à la croisée de la data, de l'ingénierie et de produits utiles.",
+    "sub": "À la recherche d’un CDI à la croisée de la data, de l’ingénierie et de produits utiles.",
     "location": "Paris, France",
-
     "links": {
-      "email": "Email",
+      "email": "E-mail",
       "phone": "Téléphone",
       "linkedin": "LinkedIn",
       "github": "GitHub"

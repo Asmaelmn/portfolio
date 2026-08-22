@@ -1,5 +1,6 @@
-import { useEffect, type MouseEvent } from 'react'
+import { useEffect, useRef, useState, type MouseEvent } from 'react'
 import { useTranslation } from 'react-i18next'
+import { AnimatePresence, motion, useReducedMotion } from 'framer-motion'
 import './App.css'
 import Hero from './components/Hero'
 import About from './components/About'
@@ -10,16 +11,60 @@ import Contact from './components/Contact'
 import ThemeToggle from './components/ThemeToggle'
 import { useCursorEffects } from './hooks/useCursorEffects'
 
+const navItems = [
+  { id: 'about', labelKey: 'nav.about' },
+  { id: 'education', labelKey: 'nav.education' },
+  { id: 'experience', labelKey: 'nav.experience' },
+  { id: 'projects', labelKey: 'nav.projects' },
+  { id: 'contact', labelKey: 'nav.contact' },
+]
+
 function App() {
   const { t, i18n } = useTranslation()
   const currentLanguage = i18n.resolvedLanguage ?? i18n.language ?? 'en'
+  const [isMobileNavOpen, setIsMobileNavOpen] = useState(false)
+  const headerRef = useRef<HTMLElement>(null)
+  const prefersReducedMotion = useReducedMotion()
   useCursorEffects()
 
   useEffect(() => {
     document.documentElement.lang = currentLanguage.startsWith('fr') ? 'fr' : 'en'
-  }, [currentLanguage])
+    document.title = t('meta.title')
+
+    document.querySelector('meta[name="description"]')?.setAttribute('content', t('meta.description'))
+    document.querySelector('meta[property="og:title"]')?.setAttribute('content', t('meta.title'))
+    document.querySelector('meta[property="og:description"]')?.setAttribute('content', t('meta.socialDescription'))
+  }, [currentLanguage, t])
+
+  useEffect(() => {
+    if (!isMobileNavOpen) return
+
+    const closeOnOutsideClick = (event: PointerEvent) => {
+      if (!headerRef.current?.contains(event.target as Node)) {
+        setIsMobileNavOpen(false)
+      }
+    }
+    const closeOnEscape = (event: KeyboardEvent) => {
+      if (event.key === 'Escape') setIsMobileNavOpen(false)
+    }
+    const desktopQuery = window.matchMedia('(min-width: 981px)')
+    const closeOnDesktop = (event: MediaQueryListEvent) => {
+      if (event.matches) setIsMobileNavOpen(false)
+    }
+
+    document.addEventListener('pointerdown', closeOnOutsideClick)
+    document.addEventListener('keydown', closeOnEscape)
+    desktopQuery.addEventListener('change', closeOnDesktop)
+
+    return () => {
+      document.removeEventListener('pointerdown', closeOnOutsideClick)
+      document.removeEventListener('keydown', closeOnEscape)
+      desktopQuery.removeEventListener('change', closeOnDesktop)
+    }
+  }, [isMobileNavOpen])
 
   const setLanguage = (language: 'fr' | 'en') => {
+    setIsMobileNavOpen(false)
     void i18n.changeLanguage(language)
   }
 
@@ -27,6 +72,7 @@ function App() {
     if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return
 
     event.preventDefault()
+    setIsMobileNavOpen(false)
 
     const target = document.getElementById(sectionId)
     if (!target) return
@@ -44,17 +90,17 @@ function App() {
   return (
     <div className="app-shell">
       <div id="home" className="hero-shell cursor-surface" data-cursor-surface>
-        <header className="site-header">
-          <a className="brand-mark" href="#home" aria-label="Asma El Mouhsine — home" onClick={(event) => navigateTo(event, 'home')}>
+        <header className="site-header" ref={headerRef}>
+          <a className="brand-mark" href="#home" aria-label={t('accessibility.home')} onClick={(event) => navigateTo(event, 'home')}>
             AE
           </a>
 
-          <nav className="site-nav" aria-label="Primary navigation">
-            <a href="#about" onClick={(event) => navigateTo(event, 'about')}>{t('nav.about')}</a>
-            <a href="#education" onClick={(event) => navigateTo(event, 'education')}>{t('nav.education')}</a>
-            <a href="#experience" onClick={(event) => navigateTo(event, 'experience')}>{t('nav.experience')}</a>
-            <a href="#projects" onClick={(event) => navigateTo(event, 'projects')}>{t('nav.projects')}</a>
-            <a href="#contact" onClick={(event) => navigateTo(event, 'contact')}>{t('nav.contact')}</a>
+          <nav className="site-nav" aria-label={t('accessibility.primaryNavigation')}>
+            {navItems.map((item) => (
+              <a key={item.id} href={`#${item.id}`} onClick={(event) => navigateTo(event, item.id)}>
+                {t(item.labelKey)}
+              </a>
+            ))}
           </nav>
 
           <div className="header-controls">
@@ -77,7 +123,40 @@ function App() {
               })}
             </div>
             <ThemeToggle />
+            <button
+              type="button"
+              className="mobile-menu-toggle"
+              aria-expanded={isMobileNavOpen}
+              aria-controls="mobile-navigation"
+              aria-label={t(isMobileNavOpen ? 'controls.closeMenu' : 'controls.openMenu')}
+              onClick={() => setIsMobileNavOpen((isOpen) => !isOpen)}
+            >
+              <span className="mobile-menu-icon" aria-hidden="true">
+                <span />
+                <span />
+              </span>
+            </button>
           </div>
+
+          <AnimatePresence>
+            {isMobileNavOpen && (
+              <motion.nav
+                id="mobile-navigation"
+                className="mobile-nav"
+                aria-label={t('accessibility.mobileNavigation')}
+                initial={prefersReducedMotion ? { opacity: 0 } : { opacity: 0, y: -9, scale: 0.985 }}
+                animate={{ opacity: 1, y: 0, scale: 1 }}
+                exit={prefersReducedMotion ? { opacity: 0 } : { opacity: 0, y: -9, scale: 0.985 }}
+                transition={{ duration: prefersReducedMotion ? 0.01 : 0.24, ease: [0.22, 1, 0.36, 1] }}
+              >
+                {navItems.map((item) => (
+                  <a key={item.id} href={`#${item.id}`} onClick={(event) => navigateTo(event, item.id)}>
+                    {t(item.labelKey)}
+                  </a>
+                ))}
+              </motion.nav>
+            )}
+          </AnimatePresence>
         </header>
 
         <Hero />

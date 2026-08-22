@@ -26,7 +26,7 @@ function Hero() {
       <div className="hero-content">
         <motion.div {...reveal(0.02)} className="hero-eyebrow-wrap">
           <p className="hero-eyebrow">
-            {t('hero.eyebrow', 'Centrale Lyon × KTH Royal Institute of Technology')}
+            {t('hero.eyebrow')}
           </p>
         </motion.div>
 
@@ -47,7 +47,7 @@ function Hero() {
             <span>{t('hero.getInTouch')}</span>
             <ArrowUpRight aria-hidden="true" size={19} strokeWidth={1.8} />
           </a>
-          <a className="hero-btn hero-btn-secondary" href="/resume.pdf" download data-magnetic data-magnetic-strength="5">
+          <a className="hero-btn hero-btn-secondary" href="/resume.pdf" download="Asma-El-Mouhsine-CV.pdf" data-magnetic data-magnetic-strength="5">
             <span>{t('hero.downloadResume')}</span>
             <Download aria-hidden="true" size={18} strokeWidth={1.8} />
           </a>

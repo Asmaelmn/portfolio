@@ -1,9 +1,21 @@
 {
+  "meta": {
+    "title": "Asma El Mouhsine — Data Scientist",
+    "description": "Portfolio of Asma El Mouhsine, a data scientist specializing in machine learning, optimization, and applied statistics.",
+    "socialDescription": "Data science, machine learning, education, experience, and selected projects."
+  },
+
+  "accessibility": {
+    "home": "Asma El Mouhsine — home",
+    "primaryNavigation": "Primary navigation",
+    "mobileNavigation": "Mobile navigation"
+  },
+
   "hero": {
     "name": "Asma El Mouhsine",
     "eyebrow": "Centrale Lyon × KTH Royal Institute of Technology",
-    "role": "Data Scientist",
-    "intro": "Passionate about building intelligent systems through machine learning, optimization and statistics. Currently contributing to AI initiatives at Ardian while pursuing a double degree between Centrale Lyon and KTH.",
+    "role": "Data Scientist at Ardian",
+    "intro": "Passionate about building intelligent systems through machine learning, optimization, and statistics. Currently pursuing a double degree between Centrale Lyon and KTH.",
     "availability": "Looking for a full-time role",
     "getInTouch": "Contact me",
     "downloadResume": "Download my CV"
@@ -20,13 +32,15 @@
   "controls": {
     "language": "Language",
     "switchToLight": "Switch to light theme",
-    "switchToDark": "Switch to dark theme"
+    "switchToDark": "Switch to dark theme",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu"
   },
 
   "about": {
     "sectionTitle": "About",
     "bio": {
-      "introduction": "I'm an engineering student and data scientist completing a double degree between Centrale Lyon and KTH Royal Institute of Technology. My interests span machine learning, applied statistics, optimization, and the design of useful data products.",
+      "introduction": "I’m an engineering student and data scientist completing a double degree between Centrale Lyon and KTH Royal Institute of Technology. My interests span machine learning, applied statistics, optimization, and the design of useful data products.",
       "experience": "At Galileo Global Education, I automated large-scale alumni survey pipelines, built NLP preprocessing workflows, and contributed to InsertML, a project focused on predicting alumni career outcomes.",
       "objective": "I enjoy turning complex, uncertain problems into reliable systems and am currently looking for a full-time role in data science or machine learning."
     },
@@ -42,17 +56,17 @@
     "sectionTitle": "Education",
     "items": {
       "centrale": {
-        "period": "2023 — Present",
+        "period": "2023–Present",
         "program": "General Engineering Program",
         "details": "Machine Learning, Data Analysis and Pattern Recognition, Algorithms and Reasoning, GUI Programming in C++"
       },
       "kth": {
-        "period": "2025 — Present",
+        "period": "2025–Present",
         "program": "Double Degree — M.Sc. Applied and Computational Mathematics (Data Science track)",
         "details": "Statistical Learning, Time Series Analysis, Deep Learning in Data Science, Regression Analysis"
       },
       "lycee": {
-        "period": "2021 — 2023",
+        "period": "2021–2023",
         "program": "Intensive training in mathematics and physics (CPGE), MPSI–MP*"
       }
     }
@@ -60,75 +74,88 @@
 
   "experience": {
     "sectionTitle": "Experience",
-
-    "stackLabel": "Stack",
-
-    "role": "Junior Data Analyst",
-    "period": "May — Aug. 2025",
-    "location": "Paris, France",
-
-    "bullets": {
-      "dataPipelines": "Cleaned and automated large-scale alumni survey data pipelines using Python and Streamlit",
-      "nlpPreprocessing": "Designed NLP preprocessing pipelines using regex, fuzzy matching, and transformer-based embeddings",
-      "insertml": "Contributed to InsertML, a data science project with Mazars, to predict alumni career outcomes",
-      "eda": "Conducted extensive EDA and feature engineering to support modeling and strategic insights",
-      "delivery": "Delivered production-ready code using Git, CI/CD, pytest and code quality tools"
+    "stackLabel": "Technologies",
+    "items": {
+      "ardian": {
+        "role": "Data Scientist Intern",
+        "period": "Sep. 2026–Present",
+        "location": "Paris, France",
+        "summary": "Contributing to data science and artificial intelligence initiatives at Ardian.",
+        "technologies": {
+          "dataScience": "Data Science",
+          "ai": "AI"
+        }
+      },
+      "galileo": {
+        "role": "Junior Data Analyst",
+        "period": "May–Aug. 2025",
+        "location": "Paris, France",
+        "bullets": {
+          "dataPipelines": "Cleaned and automated large-scale alumni survey data pipelines using Python and Streamlit.",
+          "nlpPreprocessing": "Designed NLP preprocessing pipelines using regex, fuzzy matching, and transformer-based embeddings.",
+          "insertml": "Contributed to InsertML, a data science project developed with Mazars to predict alumni career outcomes.",
+          "eda": "Conducted extensive EDA and feature engineering to support modeling and strategic insights.",
+          "delivery": "Delivered production-ready code using Git, CI/CD, pytest, and code quality tools."
+        }
+      }
     }
   },
 
   "projects": {
     "sectionTitle": "Projects",
-
     "technologies": "Technologies used",
-
+    "visuals": {
+      "accuracy": "accuracy",
+      "accuracyValue": "95.91%"
+    },
     "categories": {
       "academic": "Academic",
       "product": "Product / AI",
       "research": "Research"
     },
-
     "items": {
       "fracture": {
         "title": "Bone Fracture Detection — Computer Vision",
+        "summary": "A computer-vision pipeline combining CNN and SVM models with targeted image preprocessing and augmentation.",
         "bullets": {
-          "modeling": "Developed CNN and SVM models for automated fracture diagnosis",
-          "preprocessing": "Designed preprocessing pipeline (inpainting, cropping, normalization)",
-          "augmentation": "Improved robustness through data augmentation"
+          "modeling": "Developed CNN and SVM models for automated fracture diagnosis.",
+          "preprocessing": "Designed a preprocessing pipeline using inpainting, cropping, and normalization.",
+          "augmentation": "Improved robustness through data augmentation."
         }
       },
-
       "rag": {
         "title": "RAG PDF Chatbot (Student Assistant)",
+        "summary": "A PDF assistant combining semantic retrieval with an LLM to produce grounded, source-aware answers.",
         "bullets": {
-          "rag": "Built a Retrieval-Augmented Generation system to answer questions from user-uploaded PDFs",
-          "faiss": "Implemented document parsing, chunking, and semantic search using FAISS",
-          "llm": "Integrated an LLM to generate context-aware answers with source citations",
-          "streamlit": "Developed an interactive web interface using Streamlit"
+          "rag": "Built a Retrieval-Augmented Generation system to answer questions from user-uploaded PDFs.",
+          "faiss": "Implemented document parsing, chunking, and semantic search using FAISS.",
+          "llm": "Integrated an LLM to generate context-aware answers with source citations.",
+          "streamlit": "Developed an interactive web interface using Streamlit."
         }
       },
-
       "survival": {
         "title": "Survival Analysis for Acute Myeloid Leukemia",
+        "summary": "Clinical and genomic risk modeling developed for the ENS × QRT data challenge.",
         "bullets": {
-          "challenge": "Challenge Data ENS by QRT",
-          "modeling": "Applied statistical modeling for risk prediction and decision support",
-          "features": "Feature engineering on clinical and genomic variables"
+          "challenge": "Participated in the ENS data challenge organized by QRT.",
+          "modeling": "Applied statistical modeling for risk prediction and decision support.",
+          "features": "Engineered features from clinical and genomic variables."
         }
       },
-
       "transformers": {
         "title": "Transformer Architectures and NLP Research",
+        "summary": "French sentiment modeling with CamemBERT, paired with research into Transformer and Mamba efficiency.",
         "bullets": {
-          "sentiment": "Built a sentiment analysis model using CamemBERT — 95.91% accuracy on French movie reviews",
-          "complexity": "Analyzed computational complexity differences between Transformers and Mamba architectures"
+          "sentiment": "Built a sentiment analysis model using CamemBERT, achieving 95.91% accuracy on French movie reviews.",
+          "complexity": "Analyzed computational complexity differences between Transformer and Mamba architectures."
         }
       },
-
       "har": {
         "title": "Human Activity Recognition (Wearable Sensors)",
+        "summary": "Activity classification from wearable-sensor signals using time-domain features and ensemble models.",
         "bullets": {
-          "preprocessing": "Designed signal preprocessing and time-domain feature engineering",
-          "models": "Trained and compared Logistic Regression, Random Forest, and XGBoost models"
+          "preprocessing": "Designed signal preprocessing and time-domain feature engineering.",
+          "models": "Trained and compared Logistic Regression, Random Forest, and XGBoost models."
         }
       }
     }
@@ -136,10 +163,8 @@
 
   "contact": {
     "sectionTitle": "Contact",
-
-    "sub": "Looking for a full-time role where data, engineering and useful products meet.",
+    "sub": "Looking for a full-time role where data, engineering, and useful products meet.",
     "location": "Paris, France",
-
     "links": {
       "email": "Email",
       "phone": "Phone",

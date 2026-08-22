@@ -1,4 +1,21 @@
 .experience-timeline {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.experience-timeline::before {
+  content: '';
+  position: absolute;
+  top: 1.25rem;
+  bottom: 1.25rem;
+  left: 1.75rem;
+  width: 1px;
+  background: linear-gradient(to bottom, var(--color-accent), var(--color-border-strong) 35%, transparent);
+}
+
+.experience-item {
   display: grid;
   grid-template-columns: 3.5rem minmax(0, 1fr);
   gap: clamp(1rem, 2.5vw, 2rem);
@@ -6,17 +23,9 @@
 
 .experience-rail {
   position: relative;
+  z-index: 1;
   display: flex;
   justify-content: center;
-}
-
-.experience-rail::after {
-  content: '';
-  position: absolute;
-  top: 2.25rem;
-  width: 1px;
-  height: 8rem;
-  background: linear-gradient(var(--color-accent), transparent);
 }
 
 .experience-marker {
@@ -29,6 +38,12 @@
   border: 2px solid var(--color-accent);
   border-radius: 50%;
   box-shadow: 0 0 0 0.35rem var(--color-bg);
+}
+
+.experience-marker.is-current {
+  box-shadow:
+    0 0 0 0.35rem var(--color-bg),
+    0 0 1.5rem color-mix(in srgb, var(--color-accent) 28%, transparent);
 }
 
 .experience-marker::after {
@@ -89,6 +104,14 @@
   list-style: none;
 }
 
+.experience-summary {
+  max-width: 58rem;
+  margin-top: 2rem;
+  font-size: 0.98rem;
+  line-height: 1.7;
+  color: var(--color-text-muted);
+}
+
 .experience-list li {
   position: relative;
   padding-left: 1.35rem;
@@ -126,9 +149,13 @@
 }
 
 @media (max-width: 640px) {
-  .experience-timeline {
+  .experience-item {
     grid-template-columns: 1.5rem minmax(0, 1fr);
     gap: 0.7rem;
+  }
+
+  .experience-timeline::before {
+    left: 0.75rem;
   }
 
   .experience-marker {
@@ -140,10 +167,6 @@
 
   .experience-marker::after {
     inset: 0.22rem;
-  }
-
-  .experience-rail::after {
-    top: 1.9rem;
   }
 
   .experience-entry {
