@@ -51,12 +51,12 @@
     "sectionTitle": "Education",
     "items": {
       "centrale": {
-        "period": "2023–Present",
+        "period": "2023 to Present",
         "program": "General Engineering Program",
         "details": "Machine Learning, Data Analysis and Pattern Recognition, Algorithms and Reasoning, GUI Programming in C++"
       },
       "kth": {
-        "period": "2025–Present",
+        "period": "2025 to Present",
         "program": "Double Degree, M.Sc. Applied and Computational Mathematics (Data Science track)",
         "details": "Statistical Learning, Time Series Analysis, Deep Learning in Data Science, Regression Analysis",
         "thesis": {
@@ -66,8 +66,8 @@
         }
       },
       "lycee": {
-        "period": "2021–2023",
-        "program": "Intensive training in mathematics and physics (CPGE), MPSI–MP*"
+        "period": "2021 to 2023",
+        "program": "Intensive training in mathematics and physics (CPGE), MPSI / MP*"
       }
     }
   },
@@ -77,7 +77,7 @@
     "items": {
       "ardian": {
         "role": "Data Scientist Intern, Infrastructure Team",
-        "period": "Sep. 2026–Present",
+        "period": "Sep. 2026 to Present",
         "location": "Paris, France",
         "bullets": {
           "app": "Building the application the treasury team uses for its FX hedging decisions, end to end: pricing model, data layer, back end and interface.",
@@ -90,7 +90,7 @@
       },
       "galileo": {
         "role": "Data Analyst Intern",
-        "period": "May–Aug. 2025",
+        "period": "May to Aug. 2025",
         "location": "Paris, France",
         "bullets": {
           "dataPipelines": "Cleaned and automated large-scale alumni survey data pipelines using Python and Streamlit.",

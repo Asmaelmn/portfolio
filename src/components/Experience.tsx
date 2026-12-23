@@ -16,9 +16,8 @@ type ExperienceItem = {
   summaryKey?: string;
   bulletKeys?: string[];
   stack?: string[];
-  /** Served from public/logos; falls back to the monogram when absent. */
+  /** Served from public/logos. */
   logo?: string;
-  monogram: string;
   stackKeys?: string[];
   current?: boolean;
 };
@@ -27,7 +26,6 @@ const experiences: ExperienceItem[] = [
   {
     company: 'Ardian',
     logo: '/logos/ardian.svg',
-    monogram: 'A',
     roleKey: 'experience.items.ardian.role',
     periodKey: 'experience.items.ardian.period',
     locationKey: 'experience.items.ardian.location',
@@ -45,7 +43,6 @@ const experiences: ExperienceItem[] = [
   {
     company: 'Galileo Global Education',
     logo: '/logos/galileo.png',
-    monogram: 'G',
     roleKey: 'experience.items.galileo.role',
     periodKey: 'experience.items.galileo.period',
     locationKey: 'experience.items.galileo.location',
@@ -60,16 +57,16 @@ const experiences: ExperienceItem[] = [
   },
 ];
 
-export function InstitutionLogo({ logo, monogram, invertOnLight = false }: {
+export function InstitutionLogo({ logo, invertOnLight = false }: {
+  /** Served from public/logos. Nothing is drawn when we have no official logo. */
   logo?: string;
-  monogram: string;
   invertOnLight?: boolean;
 }) {
+  if (!logo) return null;
+
   return (
     <span className="institution-logo" aria-hidden="true">
-      {logo
-        ? <img src={logo} alt="" className={invertOnLight ? 'is-light-mark' : undefined} loading="lazy" />
-        : <span className="institution-monogram">{monogram}</span>}
+      <img src={logo} alt="" className={invertOnLight ? 'is-light-mark' : undefined} loading="lazy" />
     </span>
   );
 }
@@ -93,7 +90,7 @@ function Experience() {
 
             <article className="experience-entry cursor-surface" data-cursor-surface>
               <header className="experience-entry-header">
-                <InstitutionLogo logo={experience.logo} monogram={experience.monogram} />
+                <InstitutionLogo logo={experience.logo} />
                 <div>
                   <h3>{t(experience.roleKey)}</h3>
                   <p className="experience-company">{experience.company}</p>

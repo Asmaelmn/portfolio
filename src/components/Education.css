@@ -180,13 +180,9 @@
   border-bottom-color: currentColor;
 }
 
-.education-header {
+.education-heading {
   display: flex;
   align-items: center;
-  gap: 0.85rem;
-  flex-wrap: wrap;
-}
-
-.education-header .institution-logo {
-  order: -1;
+  gap: 0.75rem;
+  min-width: 0;
 }

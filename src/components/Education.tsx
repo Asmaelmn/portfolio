@@ -11,9 +11,8 @@ import './Education.css';
 
 type EducationEntry = {
   school: string;
-  /** Served from public/logos; falls back to the monogram when absent. */
+  /** Served from public/logos. */
   logo?: string;
-  monogram: string;
   /** The mark is white, so it has to be inverted on the light theme. */
   invertOnLight?: boolean;
   programKey: string;
@@ -26,7 +25,6 @@ type EducationEntry = {
 const educationList: EducationEntry[] = [
   {
     school: 'Centrale de Lyon',
-    monogram: 'CL',
     programKey: 'education.items.centrale.program',
     periodKey: 'education.items.centrale.period',
     detailsKey: 'education.items.centrale.details',
@@ -34,7 +32,6 @@ const educationList: EducationEntry[] = [
   {
     school: 'KTH Royal Institute of Technology',
     logo: '/logos/kth.svg',
-    monogram: 'KTH',
     invertOnLight: true,
     programKey: 'education.items.kth.program',
     periodKey: 'education.items.kth.period',
@@ -43,7 +40,6 @@ const educationList: EducationEntry[] = [
   },
   {
     school: 'Lycée Mohammed VI of Excellence',
-    monogram: 'M6',
     programKey: 'education.items.lycee.program',
     periodKey: 'education.items.lycee.period',
   },
@@ -67,12 +63,10 @@ function Education() {
             </div>
             <div className="education-content">
               <div className="education-header">
-                <InstitutionLogo
-                  logo={education.logo}
-                  monogram={education.monogram}
-                  invertOnLight={education.invertOnLight}
-                />
-                <h3>{education.school}</h3>
+                <div className="education-heading">
+                  <InstitutionLogo logo={education.logo} invertOnLight={education.invertOnLight} />
+                  <h3>{education.school}</h3>
+                </div>
                 <p className="education-period">{t(education.periodKey)}</p>
               </div>
               <p className="education-program">{t(education.programKey)}</p>

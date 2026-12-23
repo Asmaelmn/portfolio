@@ -51,12 +51,12 @@
     "sectionTitle": "Formation",
     "items": {
       "centrale": {
-        "period": "2023–aujourd’hui",
+        "period": "2023 à aujourd’hui",
         "program": "Cycle ingénieur généraliste",
         "details": "Apprentissage automatique, analyse de données et reconnaissance de formes, algorithmes et raisonnement, développement d’interfaces graphiques en C++"
       },
       "kth": {
-        "period": "2025–aujourd’hui",
+        "period": "2025 à aujourd’hui",
         "program": "Double diplôme, M.Sc. en mathématiques appliquées et calcul scientifique (parcours data science)",
         "details": "Apprentissage statistique, séries temporelles, apprentissage profond appliqué à la data science, analyse de régression",
         "thesis": {
@@ -66,8 +66,8 @@
         }
       },
       "lycee": {
-        "period": "2021–2023",
-        "program": "Classe préparatoire aux grandes écoles (CPGE), filière MPSI–MP*"
+        "period": "2021 à 2023",
+        "program": "Classe préparatoire aux grandes écoles (CPGE), filière MPSI / MP*"
       }
     }
   },
@@ -77,7 +77,7 @@
     "items": {
       "ardian": {
         "role": "Stagiaire data scientist, Équipe Infrastructure",
-        "period": "sept. 2026–aujourd’hui",
+        "period": "sept. 2026 à aujourd’hui",
         "location": "Paris, France",
         "bullets": {
           "app": "Construction de bout en bout de l’application utilisée par l’équipe de trésorerie pour ses décisions de couverture de change : modèle de pricing, couche de données, back end et interface.",
@@ -90,7 +90,7 @@
       },
       "galileo": {
         "role": "Stagiaire data analyst",
-        "period": "mai–août 2025",
+        "period": "mai à août 2025",
         "location": "Paris, France",
         "bullets": {
           "dataPipelines": "Nettoyage et automatisation de pipelines de données issus d’enquêtes auprès des alumni à grande échelle avec Python et Streamlit.",
