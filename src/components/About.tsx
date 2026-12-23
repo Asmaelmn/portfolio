@@ -12,11 +12,11 @@ const skillGroups = [
   },
   {
     labelKey: 'about.skills.dataMachineLearning',
-    skills: ['Pandas', 'Scikit-learn', 'XGBoost', 'NLP', 'Computer Vision', 'Transformers'],
+    skills: ['Pandas', 'Scikit-learn', 'LightGBM', 'NLP', 'Computer Vision', 'Monte Carlo'],
   },
   {
     labelKey: 'about.skills.tools',
-    skills: ['Git', 'Streamlit', 'Chroma', 'Pytest', 'CI/CD'],
+    skills: ['Databricks', 'Snowflake', 'Streamlit', 'Git', 'CI/CD', 'Pytest'],
   },
 ];
 
@@ -31,7 +31,8 @@ function About() {
         <div className="about-copy">
           <motion.p className="about-lead" {...itemReveal(1)}>{t('about.bio.introduction')}</motion.p>
           <motion.p {...itemReveal(2)}>{t('about.bio.experience')}</motion.p>
-          <motion.p {...itemReveal(3)}>{t('about.bio.objective')}</motion.p>
+          <motion.p {...itemReveal(3)}>{t('about.bio.previous')}</motion.p>
+          <motion.p {...itemReveal(4)}>{t('about.bio.objective')}</motion.p>
         </div>
 
         <aside className="about-skills" aria-labelledby="technical-skills-title">

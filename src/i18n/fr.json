@@ -36,7 +36,8 @@
     "sectionTitle": "À propos",
     "bio": {
       "introduction": "Je suis étudiante ingénieure et data scientist en double diplôme entre Centrale Lyon et KTH Royal Institute of Technology. Je m’intéresse au machine learning, aux statistiques appliquées, à l’optimisation et à la conception de produits data utiles.",
-      "experience": "Chez Galileo Global Education, j’ai automatisé des pipelines d’enquêtes auprès des alumni à grande échelle, conçu des workflows de prétraitement NLP et contribué à InsertML, un projet consacré à la prédiction des parcours professionnels des diplômés.",
+      "experience": "Je suis actuellement data scientist dans l’équipe infrastructure d’Ardian, à Paris, sur la couverture de change : j’y ai construit un moteur Python qui valorise et renouvelle des contrats de change à terme, mené des simulations de Monte-Carlo pour mesurer le risque qu’une couverture retire et ce qu’elle coûte, et mis en place les pipelines de données associés sur Databricks et Snowflake. Mon mémoire de master prolonge ce travail par une évaluation statistique des stratégies de couverture renouvelées.",
+      "previous": "Auparavant, chez Galileo Global Education, j’ai automatisé des pipelines d’enquêtes diplômés à grande échelle, conçu des traitements NLP pour des champs textuels bruités, et contribué à InsertML, un projet de prédiction des parcours professionnels des diplômés.",
       "objective": "J’aime transformer des problèmes complexes et incertains en systèmes fiables et je recherche actuellement un CDI en data science ou en machine learning."
     },
     "skills": {
@@ -57,7 +58,12 @@
       "kth": {
         "period": "2025–aujourd’hui",
         "program": "Double diplôme — M.Sc. en mathématiques appliquées et calcul scientifique (parcours data science)",
-        "details": "Apprentissage statistique, séries temporelles, apprentissage profond appliqué à la data science, analyse de régression"
+        "details": "Apprentissage statistique, séries temporelles, apprentissage profond appliqué à la data science, analyse de régression",
+        "thesis": {
+          "label": "Mémoire de master (chez Ardian)",
+          "title": "Statistical Evaluation of Rolling FX Forward Hedging Strategies under Simulated Macro-Financial Scenarios",
+          "link": "Télécharger le mémoire (PDF)"
+        }
       },
       "lycee": {
         "period": "2021–2023",

@@ -1,5 +1,6 @@
 import { useRef } from 'react';
 import { motion } from 'framer-motion';
+import { Download } from 'lucide-react';
 import { useTranslation } from 'react-i18next';
 import { itemReveal, sectionMotion } from '../motion';
 import SectionHeading from './SectionHeading';
@@ -7,7 +8,16 @@ import TimelineProgress from './TimelineProgress';
 import { useTimelineReach } from '../hooks/useTimelineReach';
 import './Education.css';
 
-const educationList = [
+type EducationEntry = {
+  school: string;
+  programKey: string;
+  periodKey: string;
+  detailsKey?: string;
+  /** Set on the degree whose thesis is offered for download. */
+  thesisKey?: string;
+};
+
+const educationList: EducationEntry[] = [
   {
     school: 'Centrale de Lyon',
     programKey: 'education.items.centrale.program',
@@ -19,6 +29,7 @@ const educationList = [
     programKey: 'education.items.kth.program',
     periodKey: 'education.items.kth.period',
     detailsKey: 'education.items.kth.details',
+    thesisKey: 'education.items.kth.thesis',
   },
   {
     school: 'Lycée Mohammed VI of Excellence',
@@ -51,6 +62,18 @@ function Education() {
               <p className="education-program">{t(education.programKey)}</p>
               {education.detailsKey && (
                 <p className="education-details">{t(education.detailsKey)}</p>
+              )}
+              {education.thesisKey && (
+                <div className="education-thesis">
+                  <p>
+                    <span className="education-thesis-label">{t(`${education.thesisKey}.label`)}</span>
+                    {t(`${education.thesisKey}.title`)}
+                  </p>
+                  <a href="/thesis.pdf" target="_blank" rel="noreferrer">
+                    <Download size={14} strokeWidth={1.6} />
+                    {t(`${education.thesisKey}.link`)}
+                  </a>
+                </div>
               )}
             </div>
           </motion.article>

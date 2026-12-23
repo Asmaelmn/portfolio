@@ -36,7 +36,8 @@
     "sectionTitle": "About",
     "bio": {
       "introduction": "I’m an engineering student and data scientist completing a double degree between Centrale Lyon and KTH Royal Institute of Technology. My interests span machine learning, applied statistics, optimization, and the design of useful data products.",
-      "experience": "At Galileo Global Education, I automated large-scale alumni survey pipelines, built NLP preprocessing workflows, and contributed to InsertML, a project focused on predicting alumni career outcomes.",
+      "experience": "I am currently a data scientist in the infrastructure team at Ardian, in Paris, working on currency hedging: I built a Python engine that prices and rolls FX forward contracts, ran Monte Carlo simulations to measure how much risk a hedging programme removes and at what cost, and built the data pipelines behind it on Databricks and Snowflake. My master's thesis extends that work into a statistical evaluation of rolling hedging strategies.",
+      "previous": "Before that, at Galileo Global Education, I automated large-scale alumni survey pipelines, built NLP preprocessing workflows for noisy text fields, and contributed to InsertML, a project predicting alumni career outcomes.",
       "objective": "I enjoy turning complex, uncertain problems into reliable systems and am currently looking for a full-time role in data science or machine learning."
     },
     "skills": {
@@ -57,7 +58,12 @@
       "kth": {
         "period": "2025–Present",
         "program": "Double Degree — M.Sc. Applied and Computational Mathematics (Data Science track)",
-        "details": "Statistical Learning, Time Series Analysis, Deep Learning in Data Science, Regression Analysis"
+        "details": "Statistical Learning, Time Series Analysis, Deep Learning in Data Science, Regression Analysis",
+        "thesis": {
+          "label": "Master's thesis (at Ardian)",
+          "title": "Statistical Evaluation of Rolling FX Forward Hedging Strategies under Simulated Macro-Financial Scenarios",
+          "link": "Download the thesis (PDF)"
+        }
       },
       "lycee": {
         "period": "2021–2023",
