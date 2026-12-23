@@ -25,6 +25,7 @@ type EducationEntry = {
 const educationList: EducationEntry[] = [
   {
     school: 'Centrale de Lyon',
+    logo: '/logos/centrale.png',
     programKey: 'education.items.centrale.program',
     periodKey: 'education.items.centrale.period',
     detailsKey: 'education.items.centrale.details',
