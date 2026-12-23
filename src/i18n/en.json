@@ -77,13 +77,15 @@
     "stackLabel": "Technologies",
     "items": {
       "ardian": {
-        "role": "Data Scientist Intern",
+        "role": "Data Scientist Intern — Infrastructure Team",
         "period": "Sep. 2026–Present",
         "location": "Paris, France",
-        "summary": "Contributing to data science and artificial intelligence initiatives at Ardian.",
-        "technologies": {
-          "dataScience": "Data Science",
-          "ai": "AI"
+        "bullets": {
+          "fxEngine": "Built a Python engine to price and simulate rolling FX forward hedges (interest-rate parity, mark-to-market, IRR/TVPI).",
+          "simulations": "Ran parallel stochastic FX-rate simulations to measure hedging risk reduction vs. cost across fund structures.",
+          "dataPipelines": "Built extraction and preprocessing pipelines on Databricks for Bloomberg FX swap points and spot fixings, ForexFinance rate and forward curves, and IMF inflation data via Snowflake.",
+          "dashboard": "Developed a Streamlit dashboard to explore and compare interest-rate, FX forward and inflation curves.",
+          "llmCourses": "Classified a portfolio company's course catalogs with an LLM and designed greedy and optimized grouping algorithms to identify shareable courses and estimate hours saved."
         }
       },
       "galileo": {

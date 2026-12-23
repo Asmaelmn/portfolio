@@ -77,13 +77,15 @@
     "stackLabel": "Technologies",
     "items": {
       "ardian": {
-        "role": "Stagiaire data scientist",
+        "role": "Stagiaire data scientist — Équipe Infrastructure",
         "period": "sept. 2026–aujourd’hui",
         "location": "Paris, France",
-        "summary": "Contribution à des initiatives de data science et d’intelligence artificielle chez Ardian.",
-        "technologies": {
-          "dataScience": "Data science",
-          "ai": "IA"
+        "bullets": {
+          "fxEngine": "Développement d’un moteur Python de valorisation et de simulation de couvertures de change par forwards glissants (parité des taux d’intérêt, mark-to-market, TRI/TVPI).",
+          "simulations": "Simulations stochastiques parallélisées des taux de change pour mesurer la réduction du risque de couverture par rapport à son coût selon les structures de fonds.",
+          "dataPipelines": "Construction de pipelines d’extraction et de prétraitement sur Databricks pour les points de swap et fixings spot FX Bloomberg, les courbes de taux et de forwards ForexFinance, et les données d’inflation du FMI via Snowflake.",
+          "dashboard": "Développement d’un dashboard Streamlit pour explorer et comparer les courbes de taux d’intérêt, de forwards de change et d’inflation.",
+          "llmCourses": "Classification des catalogues de formations d’une société du portefeuille à l’aide d’un LLM, et conception d’algorithmes de regroupement (glouton et optimisé) pour identifier les formations mutualisables et estimer les heures économisées."
         }
       },
       "galileo": {

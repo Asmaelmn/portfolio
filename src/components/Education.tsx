@@ -1,6 +1,10 @@
+import { useRef } from 'react';
 import { motion } from 'framer-motion';
 import { useTranslation } from 'react-i18next';
-import { sectionMotion } from '../motion';
+import { itemReveal, sectionMotion } from '../motion';
+import SectionHeading from './SectionHeading';
+import TimelineProgress from './TimelineProgress';
+import { useTimelineReach } from '../hooks/useTimelineReach';
 import './Education.css';
 
 const educationList = [
@@ -25,16 +29,17 @@ const educationList = [
 
 function Education() {
   const { t } = useTranslation();
+  const timelineRef = useRef<HTMLDivElement>(null);
+  useTimelineReach(timelineRef, '.education-item');
 
   return (
     <motion.section className="content-panel education-panel" {...sectionMotion}>
-      <div className="section-heading" id="education">
-        <h2 className="section-title">{t('education.sectionTitle')}</h2>
-      </div>
+      <SectionHeading id="education" index={2} title={t('education.sectionTitle')} />
 
-      <div className="education-timeline">
-        {educationList.map((education) => (
-          <article className="education-item" key={education.school}>
+      <div className="education-timeline" ref={timelineRef}>
+        <TimelineProgress target={timelineRef} className="education-progress" />
+        {educationList.map((education, index) => (
+          <motion.article className="education-item" key={education.school} {...itemReveal(index)}>
             <div className="education-rail" aria-hidden="true">
               <span className="education-marker" />
             </div>
@@ -48,7 +53,7 @@ function Education() {
                 <p className="education-details">{t(education.detailsKey)}</p>
               )}
             </div>
-          </article>
+          </motion.article>
         ))}
       </div>
     </motion.section>

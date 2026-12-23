@@ -1,7 +1,8 @@
 import { motion } from 'framer-motion';
 import { Code2 } from 'lucide-react';
 import { useTranslation } from 'react-i18next';
-import { sectionMotion } from '../motion';
+import { itemReveal, sectionMotion } from '../motion';
+import SectionHeading from './SectionHeading';
 import './About.css';
 
 const skillGroups = [
@@ -24,15 +25,13 @@ function About() {
 
   return (
     <motion.section className="content-panel about-panel" {...sectionMotion}>
-      <div className="section-heading" id="about">
-        <h2 className="section-title">{t('about.sectionTitle')}</h2>
-      </div>
+      <SectionHeading id="about" index={1} title={t('about.sectionTitle')} />
 
       <div className="about-layout">
         <div className="about-copy">
-          <p>{t('about.bio.introduction')}</p>
-          <p>{t('about.bio.experience')}</p>
-          <p>{t('about.bio.objective')}</p>
+          <motion.p className="about-lead" {...itemReveal(1)}>{t('about.bio.introduction')}</motion.p>
+          <motion.p {...itemReveal(2)}>{t('about.bio.experience')}</motion.p>
+          <motion.p {...itemReveal(3)}>{t('about.bio.objective')}</motion.p>
         </div>
 
         <aside className="about-skills" aria-labelledby="technical-skills-title">
@@ -42,13 +41,13 @@ function About() {
           </div>
 
           <div className="about-skill-groups">
-            {skillGroups.map((group) => (
-              <div className="about-skill-group" key={group.labelKey}>
+            {skillGroups.map((group, groupIndex) => (
+              <motion.div className="about-skill-group" key={group.labelKey} {...itemReveal(groupIndex + 1)}>
                 <h4>{t(group.labelKey)}</h4>
                 <div className="about-skill-list">
                   {group.skills.map((skill) => <span key={skill}>{skill}</span>)}
                 </div>
-              </div>
+              </motion.div>
             ))}
           </div>
         </aside>

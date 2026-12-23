@@ -10,7 +10,7 @@
   flex-direction: column;
   overflow: hidden;
   border: 1px solid var(--color-border);
-  border-radius: 2rem;
+  border-radius: 1.6rem;
   background: var(--color-surface);
   box-shadow: 0 1.4rem 4rem -3.6rem color-mix(in srgb, var(--color-text) 42%, transparent);
   transition: transform 350ms cubic-bezier(0.22, 1, 0.36, 1), border-color 280ms ease, box-shadow 280ms ease;
@@ -21,7 +21,7 @@
   display: grid;
   grid-template-columns: minmax(0, 0.82fr) minmax(24rem, 1.18fr);
   grid-template-areas: 'body signature';
-  min-height: 28rem;
+  min-height: 23rem;
   background: var(--color-surface-alt);
 }
 
@@ -54,10 +54,10 @@
 }
 
 .project-body h3 {
-  max-width: 25ch;
-  margin-top: 1rem;
+  max-width: 28ch;
+  margin-top: 0.75rem;
   font-family: var(--font-display);
-  font-size: clamp(1.45rem, 2.1vw, 1.95rem);
+  font-size: clamp(1.12rem, 1.55vw, 1.4rem);
   font-weight: 640;
   line-height: 1.16;
   letter-spacing: -0.025em;
@@ -67,7 +67,7 @@
 }
 
 .project-row:first-child .project-body h3 {
-  font-size: clamp(1.9rem, 3.2vw, 2.75rem);
+  font-size: clamp(1.45rem, 2.4vw, 2rem);
 }
 
 .project-row:hover .project-body h3 {
@@ -75,9 +75,9 @@
 }
 
 .project-summary {
-  max-width: 48ch;
-  margin-top: 1.15rem;
-  font-size: clamp(0.92rem, 1.2vw, 1rem);
+  max-width: 52ch;
+  margin-top: 0.8rem;
+  font-size: 0.88rem;
   line-height: 1.65;
   color: var(--color-text-muted);
 }
@@ -87,7 +87,7 @@
   flex-wrap: wrap;
   gap: 0.45rem;
   margin-top: auto;
-  padding-top: 1.6rem;
+  padding-top: 1.3rem;
 }
 
 .project-tags span {
@@ -102,7 +102,7 @@
 /* The signatures sit directly in the card surface: no inner frame or chrome. */
 .project-signature {
   position: relative;
-  min-height: 12.5rem;
+  min-height: 11rem;
   overflow: hidden;
   color: var(--color-accent);
 }
@@ -378,7 +378,7 @@
   }
 
   .project-row:first-child .project-signature {
-    min-height: 15rem;
+    min-height: 13rem;
   }
 
   .project-body,
@@ -387,7 +387,7 @@
   }
 
   .project-row:first-child .project-body h3 {
-    font-size: clamp(1.6rem, 7vw, 2.2rem);
+    font-size: clamp(1.3rem, 6vw, 1.7rem);
   }
 }
 

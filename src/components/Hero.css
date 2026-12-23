@@ -5,12 +5,12 @@
   grid-template-rows: minmax(0, 1fr) auto;
   width: 100%;
   min-height: 0;
-  padding: clamp(2.5rem, 7vh, 5.5rem) clamp(1.5rem, 4vw, 4rem) clamp(1.5rem, 3vw, 2.6rem);
+  padding: clamp(2rem, 6vh, 4.5rem) clamp(1.5rem, 4vw, 4rem) clamp(1.25rem, 2.5vw, 2rem);
 }
 .hero-content {
   align-self: center;
   justify-self: center;
-  width: min(100%, 1240px);
+  width: min(100%, 1080px);
   text-align: center;
 }
 
@@ -23,42 +23,42 @@
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  min-height: 2.55rem;
-  padding: 0.62rem 1.2rem;
+  min-height: 2.1rem;
+  padding: 0.45rem 1rem;
   border: 1px solid var(--color-border-strong);
   border-radius: 999px;
-  font-size: clamp(1rem, 1.35vw, 1.18rem);
-  font-weight: 650;
+  font-size: 0.84rem;
+  font-weight: 620;
   line-height: 1.3;
-  letter-spacing: 0.015em;
+  letter-spacing: 0.01em;
   color: var(--color-text-muted);
 }
 
 .hero-name {
-  margin-top: clamp(1.55rem, 3vw, 2.4rem);
+  margin-top: clamp(1.25rem, 2.5vw, 1.9rem);
   font-family: var(--font-display);
-  font-size: clamp(3rem, 7.2vw, 7.4rem);
+  font-size: clamp(2.7rem, 6vw, 5.6rem);
   font-weight: 700;
-  line-height: 0.94;
+  line-height: 0.98;
   letter-spacing: -0.04em;
   color: var(--color-text);
   text-wrap: balance;
 }
 
 .hero-role {
-  margin-top: clamp(1.4rem, 2.5vw, 2rem);
-  font-size: clamp(1.55rem, 2.4vw, 2.2rem);
-  font-weight: 680;
-  line-height: 1.2;
+  margin-top: clamp(1.1rem, 2vw, 1.6rem);
+  font-size: clamp(1.15rem, 1.8vw, 1.55rem);
+  font-weight: 600;
+  line-height: 1.35;
   letter-spacing: -0.015em;
   color: var(--color-text-muted);
   text-wrap: balance;
 }
 
 .hero-intro {
-  max-width: 68ch;
-  margin: 1.15rem auto 0;
-  font-size: clamp(0.96rem, 1.25vw, 1.12rem);
+  max-width: 62ch;
+  margin: 1rem auto 0;
+  font-size: clamp(0.9rem, 1vw, 1rem);
   line-height: 1.65;
   color: var(--color-text-muted);
   text-wrap: balance;
@@ -68,8 +68,8 @@
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
-  gap: 1rem;
-  margin-top: 1.8rem;
+  gap: 0.75rem;
+  margin-top: 1.6rem;
 }
 
 .hero-btn {
@@ -79,17 +79,46 @@
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  gap: 0.8rem;
-  min-width: 13.5rem;
-  min-height: 3.65rem;
-  padding: 0.9rem 1.5rem;
+  gap: 0.6rem;
+  min-width: 11rem;
+  min-height: 2.9rem;
+  padding: 0.7rem 1.3rem;
   border: 1px solid transparent;
   border-radius: 999px;
-  font-size: 0.98rem;
+  font-size: 0.86rem;
   font-weight: 650;
   transform: translate3d(var(--magnetic-x), calc(var(--magnetic-y) - var(--magnetic-lift)), 0);
   transition: transform 240ms ease, background-color 240ms ease, color 240ms ease, border-color 240ms ease;
   will-change: transform;
+}
+
+.hero-btn {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+}
+
+.hero-btn::before {
+  content: '';
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  z-index: -1;
+  width: 140%;
+  aspect-ratio: 1;
+  border-radius: 42%;
+  background: var(--hero-btn-fill);
+  transform: translate(-50%, 0) rotate(0deg);
+  transition: transform 700ms var(--ease-out), border-radius 700ms var(--ease-out);
+}
+
+.hero-btn:hover::before {
+  border-radius: 46%;
+  transform: translate(-50%, -62%) rotate(120deg);
+}
+
+.hero-btn-label {
+  position: relative;
 }
 
 .hero-btn.is-magnetic-active {
@@ -101,11 +130,13 @@
 }
 
 .hero-btn-primary {
+  --hero-btn-fill: var(--color-text);
   background: var(--color-accent);
   color: var(--color-accent-contrast);
 }
 
 .hero-btn-secondary {
+  --hero-btn-fill: var(--color-accent-soft);
   border-color: var(--color-border-strong);
   color: var(--color-text);
 }
@@ -115,13 +146,11 @@
 }
 
 .hero-btn-primary:hover {
-  background: var(--color-text);
   color: var(--color-surface);
 }
 
 .hero-btn-secondary:hover {
   border-color: var(--color-text-muted);
-  background: var(--color-accent-soft);
 }
 
 .hero-btn:hover svg {
@@ -141,26 +170,26 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  gap: 1.5rem;
+  flex-wrap: wrap;
+  gap: 0.6rem;
   width: 100%;
-  margin-top: clamp(2.5rem, 5vh, 4.5rem);
+  margin-top: clamp(2rem, 4.5vh, 3.75rem);
 }
 
-.availability {
+.hero-pill {
   display: inline-flex;
   align-items: center;
-  min-height: 2.55rem;
+  gap: 0.6rem;
+  min-height: 2.2rem;
+  padding: 0.45rem 0.95rem;
   border: 1px solid var(--color-border-strong);
   border-radius: 999px;
   color: var(--color-text-muted);
-  font-size: 0.78rem;
+  font-size: 0.74rem;
   font-weight: 620;
 }
 
-.availability {
-  gap: 0.65rem;
-  padding: 0.65rem 1rem;
-}
+
 
 .availability-dot {
   width: 0.5rem;
@@ -189,7 +218,7 @@
   }
 
   .hero-name {
-    font-size: clamp(3rem, 6.4vw, 6.2rem);
+    font-size: clamp(2.7rem, 5.4vw, 5rem);
   }
 
   .hero-role {
@@ -212,25 +241,25 @@
 
   .hero-eyebrow {
     max-width: 100%;
-    padding-inline: 0.9rem;
-    font-size: 0.8rem;
+    padding-inline: 0.85rem;
+    font-size: 0.72rem;
   }
 
   .hero-name {
-    margin-top: 1.4rem;
-    font-size: clamp(2.9rem, 14vw, 5.25rem);
-    line-height: 0.96;
+    margin-top: 1.2rem;
+    font-size: clamp(2.5rem, 12.5vw, 4.25rem);
+    line-height: 0.98;
     letter-spacing: -0.035em;
   }
 
   .hero-role {
-    margin-top: 1.3rem;
-    font-size: 1.5rem;
+    margin-top: 1.1rem;
+    font-size: 1.1rem;
   }
 
   .hero-intro {
-    margin-top: 0.9rem;
-    font-size: 0.93rem;
+    margin-top: 0.85rem;
+    font-size: 0.88rem;
     line-height: 1.55;
   }
 
@@ -241,19 +270,18 @@
 
   .hero-btn {
     min-width: 0;
-    min-height: 3.2rem;
-    flex: 1 1 12rem;
-    font-size: 0.9rem;
+    min-height: 2.85rem;
+    flex: 1 1 11rem;
+    font-size: 0.84rem;
   }
 
   .hero-footer {
-    margin-top: 2rem;
+    margin-top: 1.75rem;
   }
 
-  .availability {
+  .hero-pill {
     justify-content: center;
-    min-height: 2.35rem;
-    font-size: 0.72rem;
+    font-size: 0.7rem;
   }
 }
 
@@ -271,5 +299,9 @@
 @media (prefers-reduced-motion: reduce) {
   .availability-dot {
     animation: none;
+  }
+
+  .hero-btn::before {
+    transition: none;
   }
 }

@@ -2,6 +2,7 @@ import { motion } from 'framer-motion';
 import { Database, FileText, Sparkles } from 'lucide-react';
 import { useTranslation } from 'react-i18next';
 import { sectionMotion } from '../motion';
+import SectionHeading from './SectionHeading';
 import './Projects.css';
 
 type ProjectVisualKind = 'fracture' | 'rag' | 'survival' | 'transformers' | 'har';
@@ -146,9 +147,7 @@ function Projects() {
 
   return (
     <motion.section className="content-panel projects-panel" {...sectionMotion}>
-      <div className="section-heading" id="projects">
-        <h2 className="section-title">{t('projects.sectionTitle')}</h2>
-      </div>
+      <SectionHeading id="projects" index={4} title={t('projects.sectionTitle')} />
 
       <div className="projects-list">
         {projects.map((project, index) => (

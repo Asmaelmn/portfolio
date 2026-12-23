@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState, type MouseEvent } from 'react'
 import { useTranslation } from 'react-i18next'
-import { AnimatePresence, motion, useReducedMotion } from 'framer-motion'
+import { AnimatePresence, motion, useReducedMotion, useScroll, useSpring } from 'framer-motion'
 import './App.css'
 import Hero from './components/Hero'
 import About from './components/About'
@@ -9,7 +9,9 @@ import Experience from './components/Experience'
 import Projects from './components/Projects'
 import Contact from './components/Contact'
 import ThemeToggle from './components/ThemeToggle'
+import DotField from './components/motion/DotField'
 import { useCursorEffects } from './hooks/useCursorEffects'
+import { useActiveSection } from './hooks/useActiveSection'
 
 const navItems = [
   { id: 'about', labelKey: 'nav.about' },
@@ -25,7 +27,18 @@ function App() {
   const [isMobileNavOpen, setIsMobileNavOpen] = useState(false)
   const headerRef = useRef<HTMLElement>(null)
   const prefersReducedMotion = useReducedMotion()
+  const [isScrolled, setIsScrolled] = useState(false)
+  const activeSection = useActiveSection(navItems.map((item) => item.id))
+  const { scrollYProgress } = useScroll()
+  const progress = useSpring(scrollYProgress, { stiffness: 140, damping: 30, restDelta: 0.001 })
   useCursorEffects()
+
+  useEffect(() => {
+    const update = () => setIsScrolled(window.scrollY > 24)
+    update()
+    window.addEventListener('scroll', update, { passive: true })
+    return () => window.removeEventListener('scroll', update)
+  }, [])
 
   useEffect(() => {
     document.documentElement.lang = currentLanguage.startsWith('fr') ? 'fr' : 'en'
@@ -89,16 +102,31 @@ function App() {
 
   return (
     <div className="app-shell">
-      <div id="home" className="hero-shell cursor-surface" data-cursor-surface>
-        <header className="site-header" ref={headerRef}>
+      <motion.div className="scroll-progress" style={{ scaleX: progress }} aria-hidden="true" />
+
+      <header className={isScrolled ? 'site-header is-scrolled' : 'site-header'} ref={headerRef}>
           <a className="brand-mark" href="#home" aria-label={t('accessibility.home')} onClick={(event) => navigateTo(event, 'home')}>
             AE
           </a>
 
           <nav className="site-nav" aria-label={t('accessibility.primaryNavigation')}>
             {navItems.map((item) => (
-              <a key={item.id} href={`#${item.id}`} onClick={(event) => navigateTo(event, item.id)}>
+              <a
+                key={item.id}
+                href={`#${item.id}`}
+                className={activeSection === item.id ? 'is-active' : undefined}
+                aria-current={activeSection === item.id ? 'location' : undefined}
+                onClick={(event) => navigateTo(event, item.id)}
+              >
                 {t(item.labelKey)}
+                {activeSection === item.id && (
+                  <motion.span
+                    className="site-nav-indicator"
+                    layoutId="site-nav-indicator"
+                    transition={{ type: 'spring', stiffness: 380, damping: 34 }}
+                    aria-hidden="true"
+                  />
+                )}
               </a>
             ))}
           </nav>
@@ -157,8 +185,11 @@ function App() {
               </motion.nav>
             )}
           </AnimatePresence>
-        </header>
+      </header>
 
+      <div id="home" className="hero-shell cursor-surface" data-cursor-surface>
+        <DotField />
+        <div className="site-header-spacer" aria-hidden="true" />
         <Hero />
       </div>
 

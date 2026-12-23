@@ -5,6 +5,7 @@ import { FaGithub, FaLinkedinIn } from 'react-icons/fa';
 import { LuMail, LuPhone } from 'react-icons/lu';
 import type { IconType } from 'react-icons';
 import { sectionMotion } from '../motion';
+import SectionHeading from './SectionHeading';
 import { useParisTime } from '../hooks/useParisTime';
 import './Contact.css';
 
@@ -41,9 +42,7 @@ function Contact() {
 
   return (
     <motion.section className="content-panel contact-panel" {...sectionMotion}>
-      <div className="section-heading" id="contact">
-        <h2 className="section-title">{t('contact.sectionTitle')}</h2>
-      </div>
+      <SectionHeading id="contact" index={5} title={t('contact.sectionTitle')} />
 
       <p className="contact-sub">
         {t('contact.sub')}
