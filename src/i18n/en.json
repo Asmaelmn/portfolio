@@ -1,11 +1,11 @@
 {
   "meta": {
-    "title": "Asma El Mouhsine — Data Scientist",
+    "title": "Asma El Mouhsine, Data Scientist",
     "description": "Portfolio of Asma El Mouhsine, a data scientist specializing in machine learning, optimization, and applied statistics.",
     "socialDescription": "Data science, machine learning, education, experience, and selected projects."
   },
   "accessibility": {
-    "home": "Asma El Mouhsine — home",
+    "home": "Asma El Mouhsine, home",
     "primaryNavigation": "Primary navigation",
     "mobileNavigation": "Mobile navigation"
   },
@@ -36,7 +36,7 @@
     "sectionTitle": "About",
     "bio": {
       "introduction": "I’m an engineering student and data scientist completing a double degree between Centrale Lyon and KTH Royal Institute of Technology. My interests span machine learning, applied statistics, optimization, and the design of useful data products.",
-      "experience": "I am currently a data scientist in the infrastructure team at Ardian, in Paris, working on currency hedging: I built a Python engine that prices and rolls FX forward contracts, ran Monte Carlo simulations to measure how much risk a hedging programme removes and at what cost, and built the data pipelines behind it on Databricks and Snowflake. My master's thesis extends that work into a statistical evaluation of rolling hedging strategies.",
+      "experience": "I am a data scientist in the infrastructure team at Ardian, in Paris. I am building the application the treasury team uses for its FX hedging decisions, from the pricing model to the interface: it values forward contracts, breaks down what each trade costs, and compares hedging strategies over the same horizon. My master's thesis extends that work into a statistical evaluation of rolling hedging strategies.",
       "previous": "Before that, at Galileo Global Education, I automated large-scale alumni survey pipelines, built NLP preprocessing workflows for noisy text fields, and contributed to InsertML, a project predicting alumni career outcomes.",
       "objective": "I enjoy turning complex, uncertain problems into reliable systems and am currently looking for a full-time role in data science or machine learning."
     },
@@ -57,7 +57,7 @@
       },
       "kth": {
         "period": "2025–Present",
-        "program": "Double Degree — M.Sc. Applied and Computational Mathematics (Data Science track)",
+        "program": "Double Degree, M.Sc. Applied and Computational Mathematics (Data Science track)",
         "details": "Statistical Learning, Time Series Analysis, Deep Learning in Data Science, Regression Analysis",
         "thesis": {
           "label": "Master's thesis (at Ardian)",
@@ -76,17 +76,16 @@
     "stackLabel": "Technologies",
     "items": {
       "ardian": {
-        "role": "Data Scientist Intern — Infrastructure Team",
+        "role": "Data Scientist Intern, Infrastructure Team",
         "period": "Sep. 2026–Present",
         "location": "Paris, France",
         "bullets": {
-          "pricer": "Building the FX decision tool used by the treasury team: an in-house pricer for forward contracts, covering both rolls and early deliveries, which splits the cost of a trade into carry, bid-ask spread, cross-currency basis, funding, XVA and credit margin, and compares it by tenor and by bank.",
-          "pricingModel": "Modeled the pricing of forward contracts including the banks' charges, on top of market conventions.",
-          "mtm": "Added mark-to-market valuation of any contract at any date, including projections into the future, with exposure views by fund, by bank and by currency.",
-          "strategies": "Built a strategy comparison over a single horizon — a two-year forward against one year renewed once, for instance — priced on simulated market scenarios, giving distributions of annual cost, mark-to-market and funding, and a report the treasury team shares with the investment teams.",
-          "marketData": "Built the market-data layer on Databricks and Snowflake: Bloomberg rates, FX spots and swap points in mid, bid and ask, implied volatility to stress the spot, and IMF inflation data, with the compounding and frequency conventions each currency needs.",
-          "dashboard": "Shipped a dashboard to filter those curves by reporting date, horizon, currency pair and region, and to export the series used for the quarterly valuations — with the data-quality work and the requirements gathering that made it trustworthy.",
-          "llmCourses": "For an asset-management project on a portfolio company: consolidated scattered course catalogs into one database, labelled courses with an LLM so that two courses teaching the same content share a label, grouped them under deterministic constraints (hours, level, campus) and estimated the teaching hours and costs that pooling them would save."
+          "app": "Building the application the treasury team uses for its FX hedging decisions, end to end: pricing model, data layer, back end and interface.",
+          "pricer": "Prices forward rolls and early deliveries, and splits each trade into carry, bid-ask, basis, funding, XVA and credit margin, compared by tenor and by bank.",
+          "mtm": "Values any contract at any date, projects it forward, and shows exposure by fund, by bank and by currency.",
+          "strategies": "Compares hedging strategies over a common horizon on simulated market scenarios, with distributions of annual cost, mark-to-market and funding, exported as a report for the investment teams.",
+          "marketData": "Runs on a market-data layer I built on Databricks and Snowflake (Bloomberg rates, spots, swap points, implied volatility, IMF inflation), with a dashboard and the exports used for quarterly valuations.",
+          "llmCourses": "Separately, pooled a portfolio company's course catalogs with LLM labelling and rule-based grouping under pedagogical constraints, quantifying the teaching hours and cost saved."
         }
       },
       "galileo": {
@@ -117,7 +116,7 @@
     },
     "items": {
       "fracture": {
-        "title": "Bone Fracture Detection — Computer Vision",
+        "title": "Bone Fracture Detection, Computer Vision",
         "summary": "A computer-vision pipeline combining CNN and SVM models with targeted image preprocessing and augmentation.",
         "bullets": {
           "modeling": "Developed CNN and SVM models for automated fracture diagnosis.",
@@ -136,7 +135,7 @@
         }
       },
       "flora": {
-        "title": "Flora - H — HPV Self-Screening App",
+        "title": "Flora - H, HPV Self-Screening App",
         "summary": "A mobile prototype for at-home HPV self-sampling, built at the HealthXHer hackathon, with a live web demo.",
         "bullets": {
           "product": "Designed five screens: kit registration, sample tracking, results, education hub and health profile.",

@@ -16,6 +16,9 @@ type ExperienceItem = {
   summaryKey?: string;
   bulletKeys?: string[];
   stack?: string[];
+  /** Served from public/logos; falls back to the monogram when absent. */
+  logo?: string;
+  monogram: string;
   stackKeys?: string[];
   current?: boolean;
 };
@@ -23,23 +26,26 @@ type ExperienceItem = {
 const experiences: ExperienceItem[] = [
   {
     company: 'Ardian',
+    logo: '/logos/ardian.svg',
+    monogram: 'A',
     roleKey: 'experience.items.ardian.role',
     periodKey: 'experience.items.ardian.period',
     locationKey: 'experience.items.ardian.location',
     bulletKeys: [
+      'experience.items.ardian.bullets.app',
       'experience.items.ardian.bullets.pricer',
-      'experience.items.ardian.bullets.pricingModel',
       'experience.items.ardian.bullets.mtm',
       'experience.items.ardian.bullets.strategies',
       'experience.items.ardian.bullets.marketData',
-      'experience.items.ardian.bullets.dashboard',
       'experience.items.ardian.bullets.llmCourses',
     ],
-    stack: ['Python', 'Databricks', 'Snowflake', 'Bloomberg', 'Streamlit', 'LLM'],
+    stack: ['Python', 'FX Hedging', 'Forward Pricing', 'Mark-to-Market', 'Monte Carlo', 'Databricks', 'Snowflake', 'Bloomberg', 'Streamlit', 'LLM'],
     current: true,
   },
   {
     company: 'Galileo Global Education',
+    logo: '/logos/galileo.png',
+    monogram: 'G',
     roleKey: 'experience.items.galileo.role',
     periodKey: 'experience.items.galileo.period',
     locationKey: 'experience.items.galileo.location',
@@ -53,6 +59,20 @@ const experiences: ExperienceItem[] = [
     stack: ['Python', 'Streamlit', 'NLP', 'EDA', 'CI/CD'],
   },
 ];
+
+export function InstitutionLogo({ logo, monogram, invertOnLight = false }: {
+  logo?: string;
+  monogram: string;
+  invertOnLight?: boolean;
+}) {
+  return (
+    <span className="institution-logo" aria-hidden="true">
+      {logo
+        ? <img src={logo} alt="" className={invertOnLight ? 'is-light-mark' : undefined} loading="lazy" />
+        : <span className="institution-monogram">{monogram}</span>}
+    </span>
+  );
+}
 
 function Experience() {
   const { t } = useTranslation();
@@ -73,8 +93,11 @@ function Experience() {
 
             <article className="experience-entry cursor-surface" data-cursor-surface>
               <header className="experience-entry-header">
-                <h3>{t(experience.roleKey)}</h3>
-                <p className="experience-company">{experience.company}</p>
+                <InstitutionLogo logo={experience.logo} monogram={experience.monogram} />
+                <div>
+                  <h3>{t(experience.roleKey)}</h3>
+                  <p className="experience-company">{experience.company}</p>
+                </div>
               </header>
 
               <div className="experience-meta">

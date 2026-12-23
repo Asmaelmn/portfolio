@@ -1,11 +1,11 @@
 {
   "meta": {
-    "title": "Asma El Mouhsine — Data Scientist",
+    "title": "Asma El Mouhsine, Data Scientist",
     "description": "Portfolio d’Asma El Mouhsine, data scientist spécialisée en machine learning, optimisation et statistiques appliquées.",
     "socialDescription": "Data science, machine learning, formation, expériences et sélection de projets."
   },
   "accessibility": {
-    "home": "Asma El Mouhsine — accueil",
+    "home": "Asma El Mouhsine, accueil",
     "primaryNavigation": "Navigation principale",
     "mobileNavigation": "Navigation mobile"
   },
@@ -36,7 +36,7 @@
     "sectionTitle": "À propos",
     "bio": {
       "introduction": "Je suis étudiante ingénieure et data scientist en double diplôme entre Centrale Lyon et KTH Royal Institute of Technology. Je m’intéresse au machine learning, aux statistiques appliquées, à l’optimisation et à la conception de produits data utiles.",
-      "experience": "Je suis actuellement data scientist dans l’équipe infrastructure d’Ardian, à Paris, sur la couverture de change : j’y ai construit un moteur Python qui valorise et renouvelle des contrats de change à terme, mené des simulations de Monte-Carlo pour mesurer le risque qu’une couverture retire et ce qu’elle coûte, et mis en place les pipelines de données associés sur Databricks et Snowflake. Mon mémoire de master prolonge ce travail par une évaluation statistique des stratégies de couverture renouvelées.",
+      "experience": "Je suis data scientist dans l’équipe infrastructure d’Ardian, à Paris. J’y construis l’application utilisée par l’équipe de trésorerie pour ses décisions de couverture de change, du modèle de pricing jusqu’à l’interface : elle valorise les contrats à terme, décompose le coût de chaque opération et compare les stratégies de couverture sur un même horizon. Mon mémoire de master prolonge ce travail par une évaluation statistique des stratégies renouvelées.",
       "previous": "Auparavant, chez Galileo Global Education, j’ai automatisé des pipelines d’enquêtes diplômés à grande échelle, conçu des traitements NLP pour des champs textuels bruités, et contribué à InsertML, un projet de prédiction des parcours professionnels des diplômés.",
       "objective": "J’aime transformer des problèmes complexes et incertains en systèmes fiables et je recherche actuellement un CDI en data science ou en machine learning."
     },
@@ -57,7 +57,7 @@
       },
       "kth": {
         "period": "2025–aujourd’hui",
-        "program": "Double diplôme — M.Sc. en mathématiques appliquées et calcul scientifique (parcours data science)",
+        "program": "Double diplôme, M.Sc. en mathématiques appliquées et calcul scientifique (parcours data science)",
         "details": "Apprentissage statistique, séries temporelles, apprentissage profond appliqué à la data science, analyse de régression",
         "thesis": {
           "label": "Mémoire de master (chez Ardian)",
@@ -76,17 +76,16 @@
     "stackLabel": "Technologies",
     "items": {
       "ardian": {
-        "role": "Stagiaire data scientist — Équipe Infrastructure",
+        "role": "Stagiaire data scientist, Équipe Infrastructure",
         "period": "sept. 2026–aujourd’hui",
         "location": "Paris, France",
         "bullets": {
-          "pricer": "Construction de l’outil de décision FX utilisé par l’équipe de trésorerie : un pricer interne de contrats à terme, couvrant les renouvellements comme les levées anticipées, qui décompose le coût d’une opération en carry, spread bid-ask, basis, funding, XVA et marge de crédit, et le compare par ténor et par banque.",
-          "pricingModel": "Modélisation du pricing des contrats à terme en intégrant les frais des banques, au-dessus des conventions de marché.",
-          "mtm": "Valorisation mark-to-market de n’importe quel contrat à n’importe quelle date, projections futures comprises, avec des vues d’exposition par fonds, par banque et par devise.",
-          "strategies": "Comparaison de stratégies sur un même horizon — un terme à deux ans contre un an renouvelé une fois, par exemple — valorisées sur des scénarios de marché simulés, donnant les distributions du coût annuel, de la MTM et du funding, et un rapport que la trésorerie partage avec les équipes d’investissement.",
-          "marketData": "Mise en place de la couche de données de marché sur Databricks et Snowflake : taux, spots et points de swap Bloomberg en mid, bid et ask, volatilité implicite pour stresser le spot, et données d’inflation du FMI, avec les conventions de capitalisation et de fréquence propres à chaque devise.",
-          "dashboard": "Livraison d’un dashboard pour filtrer ces courbes par date de reporting, horizon, paire de devises et région, et exporter les séries utilisées pour les valorisations trimestrielles — avec le travail de qualité des données et le recueil du besoin qui le rendent fiable.",
-          "llmCourses": "Pour un projet d’asset management sur une société du portefeuille : consolidation de catalogues de cours épars en une seule base, labellisation des cours par LLM pour que deux cours au contenu identique partagent un libellé, regroupement sous contraintes déterministes (volume horaire, niveau, campus) et estimation des heures d’enseignement et des coûts économisés par la mutualisation."
+          "app": "Construction de bout en bout de l’application utilisée par l’équipe de trésorerie pour ses décisions de couverture de change : modèle de pricing, couche de données, back end et interface.",
+          "pricer": "Valorise les renouvellements et les levées anticipées de contrats à terme, et décompose chaque opération en carry, bid-ask, basis, funding, XVA et marge de crédit, comparés par ténor et par banque.",
+          "mtm": "Valorise n’importe quel contrat à n’importe quelle date, le projette dans le futur, et montre l’exposition par fonds, par banque et par devise.",
+          "strategies": "Compare des stratégies de couverture sur un même horizon à partir de scénarios de marché simulés, avec les distributions du coût annuel, de la MTM et du funding, exportées en rapport pour les équipes d’investissement.",
+          "marketData": "S’appuie sur une couche de données de marché que j’ai construite sur Databricks et Snowflake (taux, spots, points de swap Bloomberg, volatilité implicite, inflation FMI), avec un dashboard et les exports utilisés pour les valorisations trimestrielles.",
+          "llmCourses": "En parallèle, mutualisation des catalogues de cours d’une société du portefeuille : labellisation par LLM et regroupement par règles sous contraintes pédagogiques, en quantifiant les heures d’enseignement et les coûts économisés."
         }
       },
       "galileo": {
@@ -117,7 +116,7 @@
     },
     "items": {
       "fracture": {
-        "title": "Détection de fractures osseuses — Vision par ordinateur",
+        "title": "Détection de fractures osseuses, Vision par ordinateur",
         "summary": "Un pipeline de vision par ordinateur combinant CNN, SVM, prétraitement ciblé et augmentation de données.",
         "bullets": {
           "modeling": "Développement de modèles CNN et SVM pour le diagnostic automatique de fractures.",
@@ -136,7 +135,7 @@
         }
       },
       "flora": {
-        "title": "Flora - H — Application d’auto-dépistage HPV",
+        "title": "Flora - H, Application d’auto-dépistage HPV",
         "summary": "Un prototype mobile d’auto-prélèvement HPV à domicile, réalisé au hackathon HealthXHer, avec une démo web en ligne.",
         "bullets": {
           "product": "Conception de cinq écrans : enregistrement du kit, suivi de l’échantillon, résultats, contenus pédagogiques et profil santé.",
