@@ -4,13 +4,11 @@
     "description": "Portfolio of Asma El Mouhsine, a data scientist specializing in machine learning, optimization, and applied statistics.",
     "socialDescription": "Data science, machine learning, education, experience, and selected projects."
   },
-
   "accessibility": {
     "home": "Asma El Mouhsine — home",
     "primaryNavigation": "Primary navigation",
     "mobileNavigation": "Mobile navigation"
   },
-
   "hero": {
     "name": "Asma El Mouhsine",
     "eyebrow": "Centrale Lyon × KTH Royal Institute of Technology",
@@ -20,7 +18,6 @@
     "getInTouch": "Contact me",
     "downloadResume": "Download my CV"
   },
-
   "nav": {
     "about": "About",
     "education": "Education",
@@ -28,7 +25,6 @@
     "projects": "Projects",
     "contact": "Contact"
   },
-
   "controls": {
     "language": "Language",
     "switchToLight": "Switch to light theme",
@@ -36,7 +32,6 @@
     "openMenu": "Open menu",
     "closeMenu": "Close menu"
   },
-
   "about": {
     "sectionTitle": "About",
     "bio": {
@@ -51,7 +46,6 @@
       "tools": "Tools & Technologies"
     }
   },
-
   "education": {
     "sectionTitle": "Education",
     "items": {
@@ -71,7 +65,6 @@
       }
     }
   },
-
   "experience": {
     "sectionTitle": "Experience",
     "stackLabel": "Technologies",
@@ -102,7 +95,6 @@
       }
     }
   },
-
   "projects": {
     "sectionTitle": "Projects",
     "technologies": "Technologies used",
@@ -130,9 +122,18 @@
         "summary": "A PDF assistant combining semantic retrieval with an LLM to produce grounded, source-aware answers.",
         "bullets": {
           "rag": "Built a Retrieval-Augmented Generation system to answer questions from user-uploaded PDFs.",
-          "faiss": "Implemented document parsing, chunking, and semantic search using FAISS.",
+          "faiss": "Implemented document parsing, chunking, and semantic search using Chroma.",
           "llm": "Integrated an LLM to generate context-aware answers with source citations.",
           "streamlit": "Developed an interactive web interface using Streamlit."
+        }
+      },
+      "flora": {
+        "title": "Flora - H — HPV Self-Screening App",
+        "summary": "A mobile prototype for at-home HPV self-sampling, built at the HealthXHer hackathon, with a live web demo.",
+        "bullets": {
+          "product": "Designed five screens: kit registration, sample tracking, results, education hub and health profile.",
+          "results": "Presented a full HPV panel in plain language, with follow-up guidance.",
+          "demo": "Exported the React Native app to the web and deployed it as a public demo."
         }
       },
       "survival": {
@@ -160,9 +161,12 @@
           "models": "Trained and compared Logistic Regression, Random Forest, and XGBoost models."
         }
       }
+    },
+    "links": {
+      "demo": "Live demo",
+      "code": "Code"
     }
   },
-
   "contact": {
     "sectionTitle": "Contact",
     "sub": "Looking for a full-time role where data, engineering, and useful products meet.",

@@ -428,3 +428,84 @@
     transition: none;
   }
 }
+
+/* Links to the live demo and the repository, under the tags. */
+.project-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.1rem;
+  padding-top: 0.9rem;
+}
+
+.project-links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  letter-spacing: 0.02em;
+  color: var(--color-text-muted);
+  text-decoration: none;
+  border-bottom: 1px solid transparent;
+  transition: color 0.25s ease, border-color 0.25s ease;
+}
+
+.project-links a:hover,
+.project-links a:focus-visible {
+  color: var(--color-text);
+  border-bottom-color: currentColor;
+}
+
+/* Flora - H: a phone screen reduced to its blocks. */
+.project-signature--flora {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.flora-phone {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+  width: 7.2rem;
+  padding: 0.5rem;
+  border: 1px solid var(--color-border);
+  border-radius: 0.9rem;
+  background: color-mix(in srgb, var(--color-text) 3%, transparent);
+}
+
+.flora-banner {
+  height: 0.5rem;
+  border-radius: 0.2rem;
+  background: color-mix(in srgb, var(--color-text) 55%, transparent);
+}
+
+.flora-card {
+  height: 1.25rem;
+  border-radius: 0.3rem;
+  background: color-mix(in srgb, var(--color-text) 12%, transparent);
+}
+
+.flora-card--wide {
+  height: 2rem;
+}
+
+.flora-stats,
+.flora-tabs {
+  display: flex;
+  gap: 0.3rem;
+}
+
+.flora-stats i {
+  flex: 1;
+  height: 1.1rem;
+  border-radius: 0.25rem;
+  background: color-mix(in srgb, var(--color-text) 9%, transparent);
+}
+
+.flora-tabs i {
+  flex: 1;
+  height: 0.4rem;
+  border-radius: 0.2rem;
+  background: color-mix(in srgb, var(--color-text) 16%, transparent);
+}

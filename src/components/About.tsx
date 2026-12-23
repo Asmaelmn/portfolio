@@ -16,7 +16,7 @@ const skillGroups = [
   },
   {
     labelKey: 'about.skills.tools',
-    skills: ['Git', 'Streamlit', 'FAISS', 'Pytest', 'CI/CD'],
+    skills: ['Git', 'Streamlit', 'Chroma', 'Pytest', 'CI/CD'],
   },
 ];
 

@@ -1,11 +1,11 @@
 import { motion } from 'framer-motion';
-import { Database, FileText, Sparkles } from 'lucide-react';
+import { Code2, Database, ExternalLink, FileText, Sparkles } from 'lucide-react';
 import { useTranslation } from 'react-i18next';
 import { sectionMotion } from '../motion';
 import SectionHeading from './SectionHeading';
 import './Projects.css';
 
-type ProjectVisualKind = 'fracture' | 'rag' | 'survival' | 'transformers' | 'har';
+type ProjectVisualKind = 'fracture' | 'rag' | 'flora' | 'survival' | 'transformers' | 'har';
 
 type Project = {
   titleKey: string;
@@ -13,6 +13,8 @@ type Project = {
   categoryKey: string;
   tags: string[];
   visual: ProjectVisualKind;
+  demo?: string;
+  repo?: string;
 };
 
 const projects: Project[] = [
@@ -20,15 +22,26 @@ const projects: Project[] = [
     titleKey: 'projects.items.fracture.title',
     summaryKey: 'projects.items.fracture.summary',
     categoryKey: 'projects.categories.academic',
-    tags: ['CNN', 'SVM', 'Computer Vision'],
+    tags: ['CNN', 'Grad-CAM', 'Computer Vision'],
     visual: 'fracture',
+    repo: 'https://github.com/Asmaelmn/bone_fracture_detection_from_x-ray_images',
   },
   {
     titleKey: 'projects.items.rag.title',
     summaryKey: 'projects.items.rag.summary',
     categoryKey: 'projects.categories.product',
-    tags: ['RAG', 'FAISS', 'LLM', 'Streamlit'],
+    tags: ['RAG', 'Chroma', 'LLM', 'Streamlit'],
     visual: 'rag',
+    repo: 'https://github.com/Asmaelmn/rag-student-assistant',
+  },
+  {
+    titleKey: 'projects.items.flora.title',
+    summaryKey: 'projects.items.flora.summary',
+    categoryKey: 'projects.categories.product',
+    tags: ['React Native', 'Expo', 'Prototype'],
+    visual: 'flora',
+    demo: 'https://flora-happ.vercel.app',
+    repo: 'https://github.com/Asmaelmn/Flora-H_App',
   },
   {
     titleKey: 'projects.items.survival.title',
@@ -50,6 +63,7 @@ const projects: Project[] = [
     categoryKey: 'projects.categories.academic',
     tags: ['XGBoost', 'Signal Processing', 'ML'],
     visual: 'har',
+    repo: 'https://github.com/Asmaelmn/Human_Activity_Recognition',
   },
 ];
 
@@ -86,9 +100,23 @@ function RagSignature() {
     <div className="project-signature project-signature--rag" aria-hidden="true">
       <div className="rag-step"><FileText size={27} strokeWidth={1.4} /><span>PDF</span></div>
       <span className="rag-link"><i /></span>
-      <div className="rag-step"><Database size={28} strokeWidth={1.4} /><span>FAISS</span></div>
+      <div className="rag-step"><Database size={28} strokeWidth={1.4} /><span>Chroma</span></div>
       <span className="rag-link"><i /></span>
       <div className="rag-step"><Sparkles size={27} strokeWidth={1.4} /><span>LLM</span></div>
+    </div>
+  );
+}
+
+function FloraSignature() {
+  return (
+    <div className="project-signature project-signature--flora" aria-hidden="true">
+      <div className="flora-phone">
+        <span className="flora-banner" />
+        <span className="flora-card flora-card--wide" />
+        <div className="flora-stats"><i /><i /><i /></div>
+        <span className="flora-card" />
+        <div className="flora-tabs"><i /><i /><i /><i /><i /></div>
+      </div>
     </div>
   );
 }
@@ -136,6 +164,7 @@ function ProjectSignature({ kind }: { kind: ProjectVisualKind }) {
   switch (kind) {
     case 'fracture': return <FractureSignature />;
     case 'rag': return <RagSignature />;
+    case 'flora': return <FloraSignature />;
     case 'survival': return <SurvivalSignature />;
     case 'transformers': return <TransformerSignature />;
     case 'har': return <HarSignature />;
@@ -169,6 +198,22 @@ function Projects() {
               <div className="project-tags" aria-label={t('projects.technologies')}>
                 {project.tags.map((tag) => <span key={tag}>{tag}</span>)}
               </div>
+              {(project.demo || project.repo) && (
+                <div className="project-links">
+                  {project.demo && (
+                    <a href={project.demo} target="_blank" rel="noreferrer">
+                      <ExternalLink size={14} strokeWidth={1.6} />
+                      {t('projects.links.demo')}
+                    </a>
+                  )}
+                  {project.repo && (
+                    <a href={project.repo} target="_blank" rel="noreferrer">
+                      <Code2 size={14} strokeWidth={1.6} />
+                      {t('projects.links.code')}
+                    </a>
+                  )}
+                </div>
+              )}
             </div>
           </motion.article>
         ))}

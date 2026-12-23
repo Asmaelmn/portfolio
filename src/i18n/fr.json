@@ -4,13 +4,11 @@
     "description": "Portfolio d’Asma El Mouhsine, data scientist spécialisée en machine learning, optimisation et statistiques appliquées.",
     "socialDescription": "Data science, machine learning, formation, expériences et sélection de projets."
   },
-
   "accessibility": {
     "home": "Asma El Mouhsine — accueil",
     "primaryNavigation": "Navigation principale",
     "mobileNavigation": "Navigation mobile"
   },
-
   "hero": {
     "name": "Asma El Mouhsine",
     "eyebrow": "Centrale Lyon × KTH Royal Institute of Technology",
@@ -20,7 +18,6 @@
     "getInTouch": "Me contacter",
     "downloadResume": "Télécharger mon CV"
   },
-
   "nav": {
     "about": "À propos",
     "education": "Formation",
@@ -28,7 +25,6 @@
     "projects": "Projets",
     "contact": "Contact"
   },
-
   "controls": {
     "language": "Langue",
     "switchToLight": "Activer le thème clair",
@@ -36,7 +32,6 @@
     "openMenu": "Ouvrir le menu",
     "closeMenu": "Fermer le menu"
   },
-
   "about": {
     "sectionTitle": "À propos",
     "bio": {
@@ -51,7 +46,6 @@
       "tools": "Outils et technologies"
     }
   },
-
   "education": {
     "sectionTitle": "Formation",
     "items": {
@@ -71,7 +65,6 @@
       }
     }
   },
-
   "experience": {
     "sectionTitle": "Expérience",
     "stackLabel": "Technologies",
@@ -102,7 +95,6 @@
       }
     }
   },
-
   "projects": {
     "sectionTitle": "Projets",
     "technologies": "Technologies utilisées",
@@ -130,9 +122,18 @@
         "summary": "Un assistant PDF combinant recherche sémantique et LLM pour fournir des réponses contextualisées et sourcées.",
         "bullets": {
           "rag": "Développement d’un système de génération augmentée par récupération (RAG) répondant aux questions à partir de PDF importés.",
-          "faiss": "Implémentation de l’analyse, du découpage des documents et de la recherche sémantique avec FAISS.",
+          "faiss": "Implémentation de l’analyse, du découpage des documents et de la recherche sémantique avec Chroma.",
           "llm": "Intégration d’un LLM pour générer des réponses contextualisées avec citations des sources.",
           "streamlit": "Développement d’une interface web interactive avec Streamlit."
+        }
+      },
+      "flora": {
+        "title": "Flora - H — Application d’auto-dépistage HPV",
+        "summary": "Un prototype mobile d’auto-prélèvement HPV à domicile, réalisé au hackathon HealthXHer, avec une démo web en ligne.",
+        "bullets": {
+          "product": "Conception de cinq écrans : enregistrement du kit, suivi de l’échantillon, résultats, contenus pédagogiques et profil santé.",
+          "results": "Présentation d’un panel HPV complet en langage clair, avec les suites recommandées.",
+          "demo": "Export de l’application React Native vers le web et mise en ligne d’une démo publique."
         }
       },
       "survival": {
@@ -160,9 +161,12 @@
           "models": "Entraînement et comparaison de modèles de régression logistique, de forêt aléatoire et de XGBoost."
         }
       }
+    },
+    "links": {
+      "demo": "Démo en ligne",
+      "code": "Code"
     }
   },
-
   "contact": {
     "sectionTitle": "Contact",
     "sub": "À la recherche d’un CDI à la croisée de la data, de l’ingénierie et de produits utiles.",
