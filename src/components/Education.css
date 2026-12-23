@@ -179,10 +179,3 @@
   color: var(--color-text);
   border-bottom-color: currentColor;
 }
-
-.education-heading {
-  display: flex;
-  align-items: center;
-  gap: 0.75rem;
-  min-width: 0;
-}
