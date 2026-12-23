@@ -80,11 +80,13 @@
         "period": "Sep. 2026–Present",
         "location": "Paris, France",
         "bullets": {
-          "fxEngine": "Built a Python engine to price and simulate rolling FX forward hedges (interest-rate parity, mark-to-market, IRR/TVPI).",
-          "simulations": "Ran parallel stochastic FX-rate simulations to measure hedging risk reduction vs. cost across fund structures.",
-          "dataPipelines": "Built extraction and preprocessing pipelines on Databricks for Bloomberg FX swap points and spot fixings, ForexFinance rate and forward curves, and IMF inflation data via Snowflake.",
-          "dashboard": "Developed a Streamlit dashboard to explore and compare interest-rate, FX forward and inflation curves.",
-          "llmCourses": "Classified a portfolio company's course catalogs with an LLM and designed greedy and optimized grouping algorithms to identify shareable courses and estimate hours saved."
+          "pricer": "Building the FX decision tool used by the treasury team: an in-house pricer for forward contracts, covering both rolls and early deliveries, which splits the cost of a trade into carry, bid-ask spread, cross-currency basis, funding, XVA and credit margin, and compares it by tenor and by bank.",
+          "pricingModel": "Modeled the pricing of forward contracts including the banks' charges, on top of market conventions.",
+          "mtm": "Added mark-to-market valuation of any contract at any date, including projections into the future, with exposure views by fund, by bank and by currency.",
+          "strategies": "Built a strategy comparison over a single horizon — a two-year forward against one year renewed once, for instance — priced on simulated market scenarios, giving distributions of annual cost, mark-to-market and funding, and a report the treasury team shares with the investment teams.",
+          "marketData": "Built the market-data layer on Databricks and Snowflake: Bloomberg rates, FX spots and swap points in mid, bid and ask, implied volatility to stress the spot, and IMF inflation data, with the compounding and frequency conventions each currency needs.",
+          "dashboard": "Shipped a dashboard to filter those curves by reporting date, horizon, currency pair and region, and to export the series used for the quarterly valuations — with the data-quality work and the requirements gathering that made it trustworthy.",
+          "llmCourses": "For an asset-management project on a portfolio company: consolidated scattered course catalogs into one database, labelled courses with an LLM so that two courses teaching the same content share a label, grouped them under deterministic constraints (hours, level, campus) and estimated the teaching hours and costs that pooling them would save."
         }
       },
       "galileo": {

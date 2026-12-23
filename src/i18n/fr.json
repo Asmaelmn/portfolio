@@ -80,11 +80,13 @@
         "period": "sept. 2026–aujourd’hui",
         "location": "Paris, France",
         "bullets": {
-          "fxEngine": "Développement d’un moteur Python de valorisation et de simulation de couvertures de change par forwards glissants (parité des taux d’intérêt, mark-to-market, TRI/TVPI).",
-          "simulations": "Simulations stochastiques parallélisées des taux de change pour mesurer la réduction du risque de couverture par rapport à son coût selon les structures de fonds.",
-          "dataPipelines": "Construction de pipelines d’extraction et de prétraitement sur Databricks pour les points de swap et fixings spot FX Bloomberg, les courbes de taux et de forwards ForexFinance, et les données d’inflation du FMI via Snowflake.",
-          "dashboard": "Développement d’un dashboard Streamlit pour explorer et comparer les courbes de taux d’intérêt, de forwards de change et d’inflation.",
-          "llmCourses": "Classification des catalogues de formations d’une société du portefeuille à l’aide d’un LLM, et conception d’algorithmes de regroupement (glouton et optimisé) pour identifier les formations mutualisables et estimer les heures économisées."
+          "pricer": "Construction de l’outil de décision FX utilisé par l’équipe de trésorerie : un pricer interne de contrats à terme, couvrant les renouvellements comme les levées anticipées, qui décompose le coût d’une opération en carry, spread bid-ask, basis, funding, XVA et marge de crédit, et le compare par ténor et par banque.",
+          "pricingModel": "Modélisation du pricing des contrats à terme en intégrant les frais des banques, au-dessus des conventions de marché.",
+          "mtm": "Valorisation mark-to-market de n’importe quel contrat à n’importe quelle date, projections futures comprises, avec des vues d’exposition par fonds, par banque et par devise.",
+          "strategies": "Comparaison de stratégies sur un même horizon — un terme à deux ans contre un an renouvelé une fois, par exemple — valorisées sur des scénarios de marché simulés, donnant les distributions du coût annuel, de la MTM et du funding, et un rapport que la trésorerie partage avec les équipes d’investissement.",
+          "marketData": "Mise en place de la couche de données de marché sur Databricks et Snowflake : taux, spots et points de swap Bloomberg en mid, bid et ask, volatilité implicite pour stresser le spot, et données d’inflation du FMI, avec les conventions de capitalisation et de fréquence propres à chaque devise.",
+          "dashboard": "Livraison d’un dashboard pour filtrer ces courbes par date de reporting, horizon, paire de devises et région, et exporter les séries utilisées pour les valorisations trimestrielles — avec le travail de qualité des données et le recueil du besoin qui le rendent fiable.",
+          "llmCourses": "Pour un projet d’asset management sur une société du portefeuille : consolidation de catalogues de cours épars en une seule base, labellisation des cours par LLM pour que deux cours au contenu identique partagent un libellé, regroupement sous contraintes déterministes (volume horaire, niveau, campus) et estimation des heures d’enseignement et des coûts économisés par la mutualisation."
         }
       },
       "galileo": {
